@@ -15,12 +15,12 @@
   'use strict';
 
   const PIXEL_ID = '838485425972882';
-  const SKU_BIGLIETTO = 'MM_FORUM_MI_20261017';
+  const SKU_BIGLIETTO = 'MM_FORUM_MI_20271023';
 
   /* Prezzi degli SKU secondari: sono fissi in pagina (aziende/).
      Il biglietto base NON sta qui: lo decide LISTINO, vedi valoreDi(). */
   const PREZZI = {
-    'MM_FORUM_MI_20261017_AZIENDA': 599
+    'MM_FORUM_MI_20271023_AZIENDA': 599
   };
 
   /* Parametri richiesti dall'attribuzione Meta/Google, nell'ordine in cui
@@ -167,8 +167,15 @@
     metti('_fbp', consenso() ? cookie('_fbp') : '');
     metti('_fbc', fbc());
     metti('fbclid', valore('fbclid'));
-    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term']
+    ['utm_source', 'utm_campaign', 'utm_content', 'utm_term']
       .forEach(k => metti(k, valore(k)));
+    /* Chi compra partendo dal sito senza UTM proprie arrivava al checkout
+       senza medium, e nei report finiva tra gli acquisti di provenienza
+       ignota. Il valore di riserva dice almeno che e' passato da qui; se il
+       visitatore porta un utm_medium suo (un'inserzione, un post) vince
+       quello, cosi' l'attribuzione delle campagne non si perde. Richiesta di
+       Oscar, 20 dicembre 2026. */
+    metti('utm_medium', valore('utm_medium') || 'sito_forumconnections');
     metti('gclid', valore('gclid'));
     metti('src', 'landing-milano-2026');
     metti('sku', SKU_BIGLIETTO);

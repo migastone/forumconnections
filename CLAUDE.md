@@ -4,8 +4,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Cos'è questo repository
 
-La landing dell'evento **Forum Connections, Milano, 17 ottobre 2026**, più il materiale di
-lavoro che le sta intorno. Sito statico scritto a mano: nessun framework, nessun build step,
+La landing dell'evento **Forum Connections e Relationship Economy Awards, Milano, sabato
+23 ottobre 2027** (dal 20 dicembre 2026; prima era l'edizione del 17 ottobre 2026), più il
+materiale di lavoro che le sta intorno. La cartella si chiama ancora `landing-milano-2026/`
+perché il workflow di deploy punta lì. Sito statico scritto a mano: nessun framework, nessun build step,
 nessun test, nessuna dipendenza da installare. Si modifica l'HTML e si pubblica.
 
 Tutto è in italiano: interfaccia, commenti nel codice, messaggi di commit.
@@ -37,7 +39,7 @@ del repo è archivio o materiale di lavoro.
 
 | | |
 |---|---|
-| `index.html` | la home, ~1600 righe con CSS e JS **inline**: listino, countdown, testimonianze, tool dei settori |
+| `index.html` | la home, ~1600 righe con CSS e JS **inline**: listino, countdown, testimonianze, numeri di Milano 2026 |
 | `aziende/`, `upsell/` | `noindex`, raggiungibili solo da link diretto; condividono `assets/pagine-interne.css` e `assets/widget-whatsapp.css` (la home ha il suo CSS inline, il widget WhatsApp no) |
 | `staff/` | console interna per gli operatori, `noindex`. **Niente pixel qui**: tracciare gli operatori non aggiunge attribuzione |
 | `assets/consenso.js`, `assets/consenso.css` | banner del consenso, condiviso dalle tre pagine pubbliche. Espone `FCConsenso` |
@@ -53,10 +55,10 @@ del repo è archivio o materiale di lavoro.
 2. **Il prezzo non si scrive a mano.** Lo decide la data: `LISTINO` in `index.html` e gli
    elementi `[data-prezzo]` / `.price[data-fino]`. Per cambiare uno scaglione si tocca solo
    `LISTINO`. Il checkout sono link diretti a `auto.migamatch.com/shop?sku=…`
-   (`MM_FORUM_MI_20261017`, `…_AZIENDA`) marcati `data-cta="checkout"`.
-   Dal 1° ottobre 2026 lo scaglione è uno solo, 199 € fino all'evento: in `LISTINO` gli
-   scaglioni di agosto e settembre restano come storia, e le cifre di riserva scritte
-   nell'HTML (quelle che si vedono senza JavaScript) sono già 199 €.
+   (`MM_FORUM_MI_20271023`, `…_AZIENDA`) marcati `data-cta="checkout"`.
+   Per il 23 ottobre 2027 lo scaglione è uno solo, 249 € fino all'evento, ed è anche la
+   cifra di riserva scritta nell'HTML (quella che si vede senza JavaScript).
+
 
 3. **`__COMMIT__` in `staff/index.html` è un segnaposto, non un bug.** Il workflow lo sostituisce
    con lo SHA e genera `VERSIONE.txt`: la pagina confronta i due e avvisa l'operatore quando sta
@@ -86,10 +88,14 @@ del repo è archivio o materiale di lavoro.
    Il `<meta name="facebook-domain-verification">` sulla home invece **deve** restare HTML statico
    in `<head>`: Meta rilegge il sorgente, e un tag iniettato via JavaScript fa fallire la verifica.
 
-9. **I link al checkout non si scrivono completi.** L'href in pagina porta solo `sku`: il resto
+9. **I link al checkout non si scrivono completi.** L'href in pagina porta solo `sku` e
+   `add=1` (aggiunge subito il biglietto al carrello del negozio): il resto
    (`_fbp`, `_fbc`, `fbclid`, le UTM, `src`, `mm_eid`) lo attacca `tracciamento-meta.js` al
    momento del clic, quando i cookie esistono. Un href statico con i parametri dentro sarebbe
-   sempre vecchio. I nomi `_fbp` e `_fbc` viaggiano **con l'underscore**: è quello che il server a
+   sempre vecchio. Le UTM in particolare non vanno mai scritte nell'href: lo script dà la
+   precedenza a quelle dell'href, e un `utm_source=linkedin` fisso attribuirebbe a LinkedIn ogni
+   acquisto fatto dal sito. Se il visitatore non porta un `utm_medium` suo, lo script mette
+   `sito_forumconnections` (richiesta di Oscar, 20 dicembre 2026). I nomi `_fbp` e `_fbc` viaggiano **con l'underscore**: è quello che il server a
    valle si aspetta. Se cambiano le finalità del trattamento, va alzato `VERSIONE` in
    `consenso.js`, altrimenti chi ha già risposto non rivede il banner.
 
@@ -103,6 +109,17 @@ del repo è archivio o materiale di lavoro.
     `aziende/`, `upsell/` e `llms.txt`, e con lei lo SKU `…_CENA`. `upsell/` è rimasta come
     pagina del post-acquisto ma vende solo la camera in convenzione. Se torna, torna dappertutto
     insieme: programma della home, `llms.txt`, `PREZZI` e i testi della campagna.
+
+12. **Dal 2027 il Forum è su selezione.** 200 posti, e si entra con **uno** di quattro
+    requisiti: Master o superiore in MigaMATCH; un'importante rete relazionale B2B
+    dimostrabile; un'intervista nel libro «Capitale Relazionale» (Speciale Economy allegato
+    al Sole 24 ORE, accesso garantito); un invito speciale di MigaMATCH o di Economy. Il
+    sistema verifica al momento del nominativo, lo staff si riserva il controllo, e chi
+    non rientra ha il **rimborso integrale**. Questa regola è scritta in home (`#requisiti`,
+    biglietti, FAQ, chiusura), in `aziende/` e in `llms.txt`: se cambia, cambia ovunque.
+    Le cifre del formato discendono da 200 posti, tavoli da 10 e 2 giri (20 tavoli, 18
+    incontri a testa, 1.800 in sala, 19.900 coppie, 50.000 aziende): i commenti in
+    `index.html` spiegano il conto.
 
 ## staff/: console ricontatti
 
@@ -140,7 +157,7 @@ contiene bozze non approvate e 647 MB di video scaricati da YouTube.
 
 Sta **dentro questo repo e non in un progetto separato** per una ragione precisa: i fatti
 che la campagna afferma vivono qui e cambiano di continuo. Il prezzo lo decide `LISTINO`,
-i numeri della rete `dati-rete.js`, l'attribuzione `tracciamento-meta.js`, tutto il resto
+i numeri delle edizioni passate la sezione «Guarda i numeri» della home, l'attribuzione `tracciamento-meta.js`, tutto il resto
 `llms.txt`. L'11 settembre 2026 la garanzia «Matchato o rimborsato» e' sparita dal sito, e
 i testi delle ads che la promettevano sono stati corretti lo stesso giorno **perche' il
 commit era visibile nella stessa sessione**. Da un progetto separato quella modifica
@@ -154,12 +171,19 @@ la campagna lo ripete.** I punti dove di solito lo ripete sono `02-copy-ads/copy
 L'implementazione tecnica del funnel non sta qui: vive nel progetto MigaMATCH, e la
 cucitura e' `05-handoff-migamatch/`, scritta per essere autosufficiente.
 
-## assets/dati-rete.js
+## I numeri di Milano 2026 e `assets/dati-rete.js`
 
-Estrazione aggregata di produzione (17 agosto 2026) dei 2.142 connettori qualificati: alimenta il
-tool «chi puoi incontrare» della home. Il filtro sulla dimensione aziendale copre solo 987 profili
-su 2.142 e la pagina lo dichiara apertamente. Quei numeri sono verificabili da chi li legge: non
-arrotondarli né estenderli oltre quello che il commento in testa al file autorizza.
+La sezione «Non fidarti della promessa. Guarda i numeri.» della home porta i dati di Forum
+Connections Milano, 17 ottobre 2026, estratti dal DB di produzione e consegnati da Oscar il 20
+dicembre 2026. Il commento sopra la sezione elenca le cautele (il 26 a testa sempre «in 4
+sessioni», lo zero concorrenti calcolato sul piano tavoli, gli impegni scritti come «2 su 3 di
+quelli arrivati a scadenza»). Gli acquisti fatti dopo il forum sono dati interni e non vanno
+mai in pagina.
+
+`assets/dati-rete.js` (estrazione del 17 agosto 2026, 2.142 connettori) alimentava il tool
+«Chi può aprirti le porte», tolto dalla home il 20 dicembre 2026 perché con la sala selezionata
+mostrava il bacino della rete, non chi siede ai tavoli. Il file resta nel repo ma nessuna pagina
+lo carica più.
 
 ## Stile
 
@@ -170,6 +194,11 @@ posto vanno virgola, due punti, punto e virgola, parentesi, oppure due frasi sep
 E' il tic che fa riconoscere un testo generato, e qui i testi li firma una persona vera:
 i messaggi ai lead partono dal numero di Miriam, le locandine portano il nome di un relatore.
 (Oscar, 28 settembre 2026.)
+
+**Non si dice «segnalatori» né «Rete Segnalatori».** Le persone della rete sono i
+**Connettori**, e il marchio è **Rete Connettori** (https://www.reteconnettori.com). Vale per
+le pagine, `llms.txt` e ogni testo nuovo. «Segnalazione Vincente» invece è un altro marchio e
+resta. (Oscar, 20 dicembre 2026.)
 
 I commenti nel codice spiegano **perché** una cosa è fatta così, non cosa fa (il blocco `LISTINO`,
 il controllo di versione in `staff/`, la scelta di non mettere `Disallow`). Vale la pena

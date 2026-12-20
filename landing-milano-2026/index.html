@@ -21,19 +21,20 @@
      pagina apposta: in pagina partirebbe al caricamento, cioe' prima che
      l'utente abbia risposto al banner. Condiviso con le altre pagine:
      e' logica di corsa, va tenuta in un posto solo. -->
-<script src="assets/tracciamento-meta.js" data-viewcontent-sku="MM_FORUM_MI_20261017"></script>
+<script src="assets/tracciamento-meta.js" data-viewcontent-sku="MM_FORUM_MI_20271023"></script>
 
-<title>Forum Connections — Milano, 17 Ottobre 2026</title>
-<meta name="description" content="L'unico evento di networking in cui non scegli tu il tavolo: lo calcola MigaMATCH incrociando oltre 4 milioni di parametri. 36 incontri garantiti con chi conosce già i tuoi clienti. Milano, 17 ottobre 2026. Media partner: Economy.">
-<meta property="og:title" content="Forum Connections — Milano, 17 Ottobre 2026">
-<meta property="og:description" content="Smetti di sederti al tavolo sbagliato. 36 incontri calcolati da MigaMATCH su oltre 4 milioni di parametri.">
-<meta property="og:image" content="https://www.forumconnections.com/assets/img/og-forum-milano-2026.jpg">
+<title>Forum Connections e Relationship Economy Awards, Milano, 23 Ottobre 2027</title>
+<meta name="description" content="Forum Connections diventa su selezione: 200 connettori con una rete B2B verificata, tavoli composti da MigaMATCH su oltre 4 milioni di parametri e, sul palco, i Relationship Economy Awards presentati da Economy. Milano, sabato 23 ottobre 2027.">
+<meta property="og:title" content="Forum Connections e Relationship Economy Awards, Milano, 23 Ottobre 2027">
+<meta property="og:description" content="200 posti, solo su selezione. 18 incontri calcolati da MigaMATCH e la premiazione dei Relationship Economy Awards.">
+<meta property="og:image" content="https://www.forumconnections.com/assets/img/og-forum-milano-2027.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Forum Connections e Relationship Economy Awards, sabato 23 ottobre 2027, Milano. Evento riservato, solo 200 posti.">
 <meta property="og:url" content="https://www.forumconnections.com/">
 <meta property="og:locale" content="it_IT">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://www.forumconnections.com/assets/img/og-forum-milano-2026.jpg">
+<meta name="twitter:image" content="https://www.forumconnections.com/assets/img/og-forum-milano-2027.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/img/logo-fc-simbolo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -50,7 +51,7 @@
   --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
 }
 *{box-sizing:border-box}
-/* Le ancore interne (#biglietti, #tool) atterravano sotto la testata fissa:
+/* Le ancore interne (#biglietti, #requisiti) atterravano sotto la testata fissa:
    questo tiene il titolo di sezione appena sotto il bordo. */
 html{scroll-padding-top:132px}
 html{scroll-behavior:smooth}
@@ -75,18 +76,22 @@ em{font-style:italic}
 .lead{font-size:1.18rem}
 
 /* ---------- Economy strip ----------
-   Il giallo della barra e' lo stesso del logo (il JPG ha il fondo pieno):
-   cosi' l'immagine ci si appoggia sopra senza mostrare il suo rettangolo. */
-.eco-strip{background:#fce003;color:#14122B;font-size:.85rem;padding:7px 0;
-  border-bottom:2px solid rgba(0,0,0,.18)}
+   E' la stessa striscia di www.migamatch.com (giallo #fcde02, dicitura in
+   maiuscoletto, logo «Economy Magazine»), cosi' i due siti si presentano
+   allo stesso modo. Il PNG ha il fondo giallo pieno: il colore della barra
+   e' quello del logo, altrimenti si vedrebbe il suo rettangolo. */
+.eco-strip{background:#fcde02;color:#0f1a2b;font-size:.85rem;padding:7px 0;
+  border-bottom:1px solid rgba(0,0,0,.1)}
 .eco-strip .wrap{display:flex;gap:12px;align-items:center;justify-content:center;
   flex-wrap:wrap;text-align:center}
-.eco-strip .dicitura{font-weight:700;letter-spacing:.01em}
-.eco-strip img{display:block;height:32px;width:auto;max-width:100%}
+.eco-strip .dicitura{font-weight:600;font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  text-decoration:none;color:#0f1a2b}
+.eco-strip img{display:block;height:20px;width:auto;max-width:100%}
 @media(max-width:520px){
-  .eco-strip{font-size:.72rem;padding:6px 0}
-  .eco-strip .wrap{gap:6px;flex-wrap:nowrap}
-  .eco-strip img{height:19px}
+  .eco-strip{padding:6px 0}
+  .eco-strip .dicitura{font-size:9.5px;letter-spacing:.09em}
+  .eco-strip .wrap{gap:8px;flex-wrap:nowrap}
+  .eco-strip img{height:15px}
 }
 
 /* ---------- Header / logo ---------- */
@@ -198,43 +203,6 @@ section{padding:66px 0}
   margin-top:10px;color:var(--gold-dk);text-transform:uppercase;letter-spacing:.07em}
 .sec-navy .quote cite,.sec-dark .quote cite{color:var(--gold)}
 
-/* ---------- TOOL ---------- */
-.tool{background:#fff;border:2px solid var(--navy);border-radius:16px;overflow:hidden;
-  box-shadow:0 20px 60px rgba(20,18,43,.16)}
-.tool-head{background:var(--navy);color:#fff;padding:26px 28px}
-.tool-head h3{color:#fff;margin:0 0 6px}
-.tool-head p{margin:0;color:#C3BEE4;font-size:.94rem}
-.tool-body{padding:28px}
-.tool-step{font-family:var(--sans);font-weight:800;font-size:.74rem;letter-spacing:.14em;
-  text-transform:uppercase;color:var(--gold-dk);margin-bottom:12px}
-.chips{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:8px}
-.chip{border:1.5px solid var(--line);background:#fff;border-radius:99px;
-  padding:9px 15px;font-size:.87rem;font-weight:600;color:var(--body);cursor:pointer;
-  font-family:var(--sans);transition:.12s;display:flex;align-items:center;gap:7px}
-.chip:hover{border-color:var(--gold-dk);background:#FFFBF0}
-.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
-.chip[aria-pressed="true"] .cnt{color:var(--gold)}
-.chip .cnt{font-weight:800;color:var(--gold-dk);font-size:.8rem}
-.tool-out{margin-top:26px;border-top:1px solid var(--line);padding-top:24px}
-.tool-empty{color:#8B87A6;font-style:italic;text-align:center;padding:26px 10px;margin:0}
-.res-head{background:linear-gradient(150deg,var(--navy),var(--navy-2));color:#fff;
-  border-radius:12px;padding:22px 24px;margin-bottom:22px;text-align:center}
-.res-head .big{font-family:var(--display);font-size:clamp(2.4rem,7vw,3.6rem);color:var(--gold);
-  line-height:1;display:block}
-.res-head p{margin:8px 0 0;color:#CFC9EC;font-size:.95rem}
-.res-grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-.res-col h4{font-family:var(--sans);font-weight:800;font-size:.76rem;letter-spacing:.13em;
-  text-transform:uppercase;color:var(--gold-dk);margin:0 0 12px;padding-bottom:8px;
-  border-bottom:2px solid var(--line)}
-.res-list{list-style:none;margin:0;padding:0}
-.res-list li{display:flex;justify-content:space-between;gap:14px;align-items:baseline;
-  padding:9px 0;border-bottom:1px dashed var(--line);font-size:.94rem}
-.res-list li:last-child{border-bottom:0}
-.res-list .n{font-weight:800;color:var(--navy);font-variant-numeric:tabular-nums;flex:none}
-.res-list .role{font-weight:700;color:var(--ink)}
-.res-list .sect{color:#7C7896;font-size:.85rem}
-.tool-note{font-size:.79rem;color:#8B87A6;margin-top:20px;line-height:1.55}
-
 /* ---------- Economy block ---------- */
 .eco-hero{background:#0E1A3C;color:#DCE4F5}
 .eco-hero h2{color:#fff}
@@ -282,6 +250,16 @@ section{padding:66px 0}
   letter-spacing:.07em;margin-bottom:10px}
 .sp p{font-size:.92rem;margin:0}
 .sec-navy .sp .role{color:var(--gold)}
+/* Segnaposto degli ospiti d'onore non ancora annunciati: stesso ingombro
+   della foto vera, cosi' quando arriva il nome la griglia non si muove. */
+.sp.attesa .foto{width:130px;height:130px;border-radius:50%;margin:0 auto 14px;
+  border:3px dashed var(--gold);display:flex;align-items:center;justify-content:center;
+  font-family:var(--display);font-size:3rem;color:var(--gold-dk);background:#FFFBF0}
+.sp.attesa h3{color:#8B87A6}
+@media(max-width:520px){
+  #ospiti-tavoli .relatori{grid-template-columns:repeat(2,1fr)}
+  .sp.attesa .foto{width:96px;height:96px;font-size:2.4rem}
+}
 .logos{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;align-items:center}
 .logos img{height:64px;width:auto;object-fit:contain;background:#fff;border-radius:8px;padding:8px}
 
@@ -381,23 +359,23 @@ footer a{color:#B9B3DA}
 <div class="testata">
 <div class="eco-strip">
   <div class="wrap">
-    <span class="dicitura">In partnership editoriale con:</span>
-    <img src="assets/img/logo-economy-orizzontale.jpg"
-         alt="Economy — inserto de Il Sole 24 ORE" width="1376" height="217" loading="eager">
+    <a href="#economy" class="dicitura">In partnership editoriale con:</a>
+    <a href="https://www.economymagazine.it" target="_blank" rel="noopener"><img src="assets/img/logo-economy-magazine.png"
+         alt="Economy Magazine" width="595" height="96" loading="eager"></a>
   </div>
 </div>
 
 <!-- ══════════ HEADER ══════════ -->
 <header class="site-head">
   <div class="wrap">
-    <a href="#top" class="logo">
+    <a href="#top" class="logo" aria-label="Forum Connections">
       <img src="assets/img/logo-fc-simbolo.png" alt="">
       <span class="mark"><span class="w">FORUM</span> <span class="y">CONNECTIONS</span></span>
     </a>
     <div class="head-cta">
       <div class="head-date">
-        <b>Milano · 17 Ottobre 2026</b>
-        UNA Hotels Expo Fiera
+        <b>Milano · 23 Ottobre 2027</b>
+        Solo su selezione · 200 posti
       </div>
       <a href="#biglietti" class="btn sm">Prendi il posto</a>
     </div>
@@ -408,17 +386,19 @@ footer a{color:#B9B3DA}
 <!-- ══════════ HERO ══════════ -->
 <section class="hero" id="top">
   <div class="wrap">
-    <p class="kicker" style="color:var(--gold)">Milano · Sabato 17 Ottobre 2026 · UNA Hotels Expo Fiera</p>
-    <h1>Ti sei mai alzato da un tavolo<br>di networking pensando<br><span class="y">«ho appena buttato via 4 ore»?</span></h1>
-    <p class="sub">Succede perché a quel tavolo ci sei finito <strong>per caso</strong>. Il 17 ottobre a Milano il caso non è invitato:
-      a decidere chi si siede accanto a te è <strong>MigaMATCH</strong>, l'app che incrocia
-      <strong>oltre 4 milioni di parametri</strong> prima ancora che tu entri in sala.</p>
+    <p class="kicker" style="color:var(--gold)">Milano · Sabato 23 Ottobre 2027 · Edizione speciale con i Relationship Economy Awards</p>
+    <h1>200 posti.<br>Nessuno ci arriva<br><span class="y">per caso.</span></h1>
+    <p class="sub">Forum Connections cambia: <strong>non è più aperto a tutti</strong>. Ai tavoli siedono solo
+      connettori con una <strong>rete B2B vera e verificata</strong>, e i tavoli li compone
+      <strong>MigaMATCH</strong> incrociando oltre 4 milioni di parametri. Nel pomeriggio, sul palco,
+      <strong>Economy presenta i Relationship Economy Awards</strong>.</p>
 
     <div class="hero-video">
       <div class="ratio">
         <iframe src="https://player.vimeo.com/video/1256886742?badge=0" title="Forum Connections Milano 2026, il best-of" allowfullscreen loading="lazy"></iframe>
       </div>
     </div>
+    <p style="font-size:.85rem;color:#B9B3DA;margin:10px 0 0">L'edizione di Milano 2026 in tre minuti.</p>
 
     <div class="countdown" id="cd">
       <div class="cd-box"><span id="cd-d">–</span><small>Giorni</small></div>
@@ -428,58 +408,128 @@ footer a{color:#B9B3DA}
     </div>
 
     <div class="cta-block">
-      <a href="#biglietti" class="btn big">VOGLIO IL MIO TAVOLO CALCOLATO →</a>
-      <p class="btn-sub" style="color:#B9B3DA">Posti limitati a 250 · Pranzo incluso</p>
-
-      <div class="bonus-match">
-        <span class="tag">Incluso nell'iscrizione</span>
-        <p><strong>Un match gratuito, subito.</strong> Appena ti iscrivi ti profili su MigaMATCH
-          e l'algoritmo ti restituisce il tuo primo abbinamento. Il networking calcolato
-          lo provi da casa, prima ancora di arrivare a Milano.</p>
-      </div>
+      <a href="#biglietti" class="btn big">VOGLIO UNO DEI 200 POSTI →</a>
+      <p class="btn-sub" style="color:#B9B3DA">Accesso solo su requisiti · <a href="#requisiti" style="color:var(--gold)">verifica se rientri</a> · Pranzo e open bar inclusi</p>
     </div>
 
     <!-- Le cifre di questa fascia discendono tutte dalla capienza e dal formato,
-         e vanno ricalcolate insieme se cambia uno dei due: 250 posti a tavoli da
-         10 fanno 25 tavoli, 4 giri fanno 36 incontri a testa (4 x 9), e in sala
-         4.500 incontri distinti (45 coppie per tavolo x 25 tavoli x 4 giri, che e'
-         anche 250 x 36 / 2, perche' ogni incontro conta due persone). -->
+         e vanno ricalcolate insieme se cambia uno dei due: 200 posti a tavoli da
+         10 fanno 20 tavoli, 2 giri fanno 18 incontri a testa (2 x 9), e in sala
+         1.800 incontri distinti (45 coppie per tavolo x 20 tavoli x 2 giri, che e'
+         anche 200 x 18 / 2, perche' ogni incontro conta due persone). -->
     <div class="hero-meta">
-      <div><b>250</b> ospiti business</div>
-      <div><b>36</b> incontri garantiti</div>
-      <div><b>38%</b> aziende 1–50 Mln €</div>
-      <div><b>4.500</b> speed meeting</div>
+      <div><b>200</b> connettori selezionati</div>
+      <div><b>18</b> incontri calcolati</div>
+      <div><b>20</b> tavoli da 10</div>
+      <div><b>1</b> premiazione nazionale</div>
     </div>
   </div>
 </section>
 
-<!-- ══════════ PROBLEMA ══════════ -->
+<!-- ══════════ COSA CAMBIA ══════════ -->
 <section>
   <div class="wrap narrow">
-    <p class="kicker">Parliamoci chiaro</p>
-    <h2>Il problema non è il networking.<br>È <em>il tavolo sbagliato</em>.</h2>
+    <p class="kicker">Cosa cambia nel 2027</p>
+    <h2>Non è più aperto a tutti.<br>Ed è <em>esattamente</em> il punto.</h2>
 
-    <p class="lead">Hai pagato il biglietto. Hai perso il sabato. Hai stampato i biglietti da visita.
-      E poi ti sei ritrovato seduto tra <strong>altri tre che fanno esattamente il tuo mestiere</strong>,
-      uno che vende un gestionale a chi non ne ha bisogno, e un tizio che ti ha fatto un pitch di undici minuti
-      senza chiederti nemmeno come ti chiami.</p>
+    <p class="lead">Fino all'anno scorso il biglietto lo poteva comprare chiunque avesse una partita IVA.
+      L'algoritmo faceva il meglio possibile con chi c'era in sala. Funzionava: a Milano, il 17 ottobre 2026,
+      il 100% dei partecipanti è uscito con almeno una connessione.</p>
 
-    <p>Alla fine della giornata hai in tasca dodici biglietti da visita. Ne richiami due. Uno non risponde.
-      L'altro ti dice «ci sentiamo a settembre».</p>
+    <p>Ma un algoritmo, per quanto bravo, compone i tavoli con le persone che gli dai.
+      <strong>Quest'anno abbiamo selezionato prima la sala, poi i tavoli.</strong></p>
 
-    <p><strong>Non è colpa tua. È colpa di come sono costruiti questi eventi.</strong> Perché nel 99% dei casi
-      il criterio con cui ti assegnano un posto è uno solo: <em>dove c'era la sedia libera</em>.</p>
-
-    <ul class="bul x">
-      <li><strong>Ti siedi con i tuoi concorrenti.</strong> Quattro consulenti aziendali allo stesso tavolo che si guardano in cagnesco e parlano del tempo.</li>
-      <li><strong>Ti siedi con chi non può servirti a niente.</strong> Simpaticissimo. Inutile per il tuo business, oggi e nei prossimi dieci anni.</li>
-      <li><strong>Ti siedi con chi vuole vendere a te.</strong> E passi il round a difenderti invece che a costruire.</li>
-      <li><strong>Non sai chi c'è in sala.</strong> Scopri solo dopo, in foto su LinkedIn, che la persona che ti serviva era a sei metri da te.</li>
+    <ul class="bul">
+      <li><strong>Ogni persona al tuo tavolo ha una rete B2B vera.</strong> Non chi spera di farsela quel giorno: chi ce l'ha già, e lo ha dimostrato.</li>
+      <li><strong>Nessuno è lì per venderti qualcosa al primo giro.</strong> Chi entra sa già come funziona una rete: dà prima di chiedere.</li>
+      <li><strong>Diciotto incontri, nessuno sprecato.</strong> Due giri a tavoli da dieci, composti da MigaMATCH su persone che sono già connettori.</li>
+      <li><strong>Duecento persone, non una di più.</strong> Una sala piccola abbastanza da ricordarsi i nomi, grande abbastanza da contare.</li>
     </ul>
 
     <div class="quote">
-      Ogni evento di networking ti vende la stessa promessa: «conoscerai persone interessanti».
-      Nessuno ti dice mai <em>quali</em>. E soprattutto: nessuno si prende la responsabilità di <em>calcolarlo</em>.
+      Il valore di un evento di networking non lo decide il palco. Lo decide chi è seduto accanto a te.
+      Per questo, quest'anno, chi è seduto accanto a te lo abbiamo scelto due volte.
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ REQUISITI ══════════ -->
+<section class="sec-navy" id="requisiti">
+  <div class="wrap">
+    <div class="narrow" style="text-align:center;margin-bottom:34px">
+      <p class="kicker" style="color:var(--gold)">Chi può entrare</p>
+      <h2>Basta uno di questi<br>quattro requisiti</h2>
+      <p class="lead">Non serve averli tutti. <strong>Ne basta uno.</strong></p>
+    </div>
+
+    <div class="grid g4">
+      <div class="card"><span class="num">1</span><h3>Master o superiore in MigaMATCH</h3>
+        <p style="margin:0">Hai una qualifica <strong>Master o superiore</strong> nella rete MigaMATCH.</p></div>
+      <div class="card"><span class="num">2</span><h3>Una rete B2B importante</h3>
+        <p style="margin:0">Puoi <strong>dimostrare</strong> di avere un'importante rete relazionale e un'esperienza reale di rete B2B.</p></div>
+      <div class="card"><span class="num">3</span><h3>Intervistato in «Capitale Relazionale»</h3>
+        <p style="margin:0">Sei tra gli intervistati del libro bianco <strong>allegato al Sole 24 ORE</strong>: per te l'accesso è garantito.</p></div>
+      <div class="card"><span class="num">4</span><h3>Invito speciale</h3>
+        <p style="margin:0">Hai ricevuto un <strong>invito speciale</strong> da MigaMATCH o da Economy.</p></div>
+    </div>
+
+    <div class="narrow" style="margin-top:38px">
+      <h3>Come funziona la verifica</h3>
+      <ul class="bul">
+        <li><strong>Prendi il biglietto qui sul sito.</strong> Quando inserisci il tuo nominativo, il sistema verifica i requisiti.</li>
+        <li><strong>Lo staff si riserva un controllo</strong> su ogni iscrizione, prima dell'evento.</li>
+        <li><strong>Se non rientri in nessuno dei quattro requisiti, ti rimborsiamo il 100% del biglietto.</strong> Nessun rischio a provarci.</li>
+      </ul>
+      <p style="font-size:.95rem">Non sei sicuro di rientrare? <a href="https://wa.me/393382915378?text=Vorrei%20sapere%20se%20ho%20i%20requisiti%20per%20Forum%20Connections%202027." target="_blank" rel="noopener" style="color:var(--gold);font-weight:700">Scrivici su WhatsApp</a> prima di comprare: te lo diciamo noi.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ AWARDS ══════════ -->
+<section class="sec-dark" id="awards">
+  <div class="wrap">
+    <div class="grid g2" style="align-items:center;gap:44px">
+      <div>
+        <img src="assets/img/awards-locandina.jpg" alt="Economy presenta i Relationship Economy Awards, il Gran Galà d'Autunno del Capitale Relazionale, Milano, autunno 2027"
+             style="border-radius:12px;box-shadow:0 24px 60px rgba(0,0,0,.5);width:100%;max-width:440px;margin:0 auto" loading="lazy">
+      </div>
+      <div>
+        <p class="kicker" style="color:var(--gold)">Economy presenta</p>
+        <h2>Relationship Economy Awards</h2>
+        <p class="lead"><strong>Il Gran Galà d'Autunno del Capitale Relazionale.</strong>
+          I premi ai migliori connettori e alle imprese certificate MigaMATCH, consegnati
+          dal palco del Forum.</p>
+        <p>Per la prima volta le relazioni d'affari hanno un riconoscimento pubblico: non chi ha
+          venduto di più, ma <strong>chi ha fatto incontrare le persone giuste</strong> e le imprese che
+          su quelle relazioni hanno costruito risultati misurabili.</p>
+        <ul class="bul">
+          <li><strong>Alle 15:15</strong> un'ora di premiazione, con Economy.</li>
+          <li><strong>Alle 16:15</strong> le foto con i premiati e gli interventi finali.</li>
+          <li><strong>Tu sei in sala.</strong> Accanto ai premiati, non in platea a guardarli da lontano.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ IL LIBRO ══════════ -->
+<section class="sec-alt" id="libro">
+  <div class="wrap">
+    <div class="grid g2" style="align-items:center;gap:44px">
+      <div>
+        <p class="kicker">Speciale Economy, allegato al Sole 24 ORE</p>
+        <h2>Capitale Relazionale</h2>
+        <p class="lead"><strong>Il libro bianco dell'ingegneria relazionale.</strong>
+          I connettori e le imprese certificate, raccontati da chi le relazioni le costruisce per mestiere.</p>
+        <p>Edizione 01, primo semestre 2027: uno speciale di Economy distribuito in allegato al
+          Sole 24 ORE, con le interviste ai connettori e alle imprese della rete MigaMATCH.</p>
+        <p><strong>Chi è intervistato nel libro ha l'accesso garantito al Forum</strong>: è uno dei
+          quattro requisiti, e da solo basta.</p>
+      </div>
+      <div>
+        <img src="assets/img/libro-capitale-relazionale-sole24ore.webp" alt="Il libro Capitale Relazionale, Speciale Magazine Economy, edizione 01, primo semestre 2027, appoggiato su una copia del Sole 24 ORE"
+             width="900" height="1200" style="width:100%;max-width:440px;margin:0 auto;border-radius:12px;box-shadow:0 22px 50px rgba(20,18,43,.28)" loading="lazy">
+      </div>
     </div>
   </div>
 </section>
@@ -493,8 +543,8 @@ footer a{color:#B9B3DA}
     <p class="lead">È la domanda giusta. Ed è qui che quasi tutti gli eventi ti raccontano una bugia gentile:
       ti fanno credere che troverai <strong>i tuoi clienti</strong> seduti lì ad aspettarti.</p>
 
-    <p>Non è così. Non lo è mai stato. E se ci pensi due secondi, lo sai già:
-      il tuo cliente ideale il sabato non va alle giornate di networking. <strong>Lavora. O sta con i figli.</strong></p>
+    <p>Non è così. Il tuo cliente ideale il sabato non va alle giornate di networking.
+      <strong>Lavora. O sta con i figli.</strong></p>
 
     <p style="font-size:1.3rem;color:#fff;line-height:1.45"><strong>Ecco la verità che cambia tutto:</strong><br>
       al Forum non ti siedi con i tuoi potenziali clienti.<br>
@@ -502,7 +552,7 @@ footer a{color:#B9B3DA}
 
     <p>Con chi ci parla ogni settimana. Chi gli ha visto i bilanci. Chi gli ha rifatto il sito.
       Chi gli gestisce le assunzioni, la sicurezza, l'assicurazione, il magazzino.
-      <strong>Chi ha la loro fiducia</strong> — quella cosa che tu, partendo da zero con una chiamata a freddo,
+      <strong>Chi ha la loro fiducia</strong>: quella cosa che tu, partendo da zero con una chiamata a freddo,
       impiegheresti otto mesi a costruire. Se ci riesci.</p>
 
     <ul class="bul">
@@ -513,12 +563,12 @@ footer a{color:#B9B3DA}
     </ul>
 
     <p style="font-size:1.15rem"><strong>Ogni professionista in quella sala conosce in media 250 contatti business.</strong>
-      Moltiplica per le 250 persone sedute ai tavoli: la sala interconnette
-      <strong>62.500 aziende di primo livello</strong>, in oltre venti settori diversi.
-      Poi dimmi ancora che il problema è «non conosco nessuno».</p>
+      Moltiplica per le 200 persone sedute ai tavoli: la sala interconnette
+      <strong>50.000 aziende di primo livello</strong>. E quest'anno sono 200 persone
+      che quella rete l'hanno già dimostrata.</p>
 
     <div class="cta-block">
-      <a href="#tool" class="btn">FAMMI VEDERE CHI PUÒ PRESENTARMI →</a>
+      <a href="#chi" class="btn">FAMMI VEDERE CHI C'È →</a>
     </div>
   </div>
 </section>
@@ -552,13 +602,13 @@ footer a{color:#B9B3DA}
 
     <div class="grid g4">
       <div class="card"><span class="num">4 Mln+</span><strong>parametri incrociati</strong><br><span style="font-size:.88rem">prima che la sala apra</span></div>
-      <!-- 31.125 = le coppie possibili fra 250 persone (250 x 249 / 2): AIRA le
+      <!-- 19.900 = le coppie possibili fra 200 persone (200 x 199 / 2): AIRA le
            valuta tutte per comporre i tavoli. Se il punteggio diventasse
-           direzionale (A verso B diverso da B verso A) sarebbero 62.250, ma
+           direzionale (A verso B diverso da B verso A) sarebbero 39.800, ma
            allora la parola giusta non e' piu' «coppia». I tavoli per persona
-           sono i giri: quattro. -->
-      <div class="card"><span class="num">31.125</span><strong>affinità di coppia</strong><br><span style="font-size:.88rem">calcolate e valutate 1–10</span></div>
-      <div class="card"><span class="num">4</span><strong>tavoli per persona</strong><br><span style="font-size:.88rem">composti uno per uno</span></div>
+           sono i giri: due. -->
+      <div class="card"><span class="num">19.900</span><strong>affinità di coppia</strong><br><span style="font-size:.88rem">calcolate e valutate 1–10</span></div>
+      <div class="card"><span class="num">2</span><strong>tavoli per persona</strong><br><span style="font-size:.88rem">composti uno per uno</span></div>
       <div class="card"><span class="num">0</span><strong>posti lasciati al caso</strong><br><span style="font-size:.88rem">nemmeno uno</span></div>
     </div>
 
@@ -568,83 +618,104 @@ footer a{color:#B9B3DA}
         È la piattaforma su cui vive tutta la rete: <strong>ti accompagna prima</strong> (profilazione e preparazione),
         <strong>durante</strong> (chi hai davanti, perché ve l'ha messo l'algoritmo, cosa chiedergli)
         <strong>e dopo</strong> (i match continuano ad arrivare anche quando sei tornato in ufficio).</p>
-      <p style="font-size:.92rem;color:#7C7896"><em>AIRA© — Algoritmo dell'Ingegneria Relazionale Automatico — è il motore
+      <p style="font-size:.92rem;color:#7C7896"><em>AIRA© (Algoritmo dell'Ingegneria Relazionale Automatico) è il motore
         che alimenta MigaMATCH ed è la stessa tecnologia raccontata da Economy nella rubrica dedicata all'ingegneria relazionale.</em></p>
     </div>
   </div>
 </section>
 
-<!-- ══════════ IL TOOL ══════════ -->
-<section id="tool">
+<!-- ══════════ CHI C'È ══════════ -->
+<!-- Qui prima c'era il tool «Chi può aprirti le porte», alimentato da
+     assets/dati-rete.js (estrazione di agosto 2026 di tutta la rete). Dal 2027
+     la sala e' selezionata per requisiti, e mostrare i numeri dell'intera rete
+     avrebbe raccontato il bacino, non le persone che siedono davvero ai tavoli.
+     Tolto il 20 dicembre 2026 su indicazione di Oscar. -->
+<section id="chi">
   <div class="wrap">
     <div class="narrow" style="text-align:center;margin-bottom:34px">
       <p class="kicker">Rispondiamo davvero alla domanda «chi c'è?»</p>
-      <h2>Dimmi chi vuoi raggiungere.<br>Ti dico chi può presentartelo.</h2>
-      <p class="lead">Nessun altro evento ti fa vedere questa cosa prima di comprare il biglietto.
-        Seleziona i settori in cui vuoi entrare: ti mostriamo <strong>quante persone della rete
-        hanno influenza reale lì dentro</strong> e — soprattutto — <strong>che mestiere fanno</strong>.
-        Perché è quello il tuo ponte.</p>
+      <h2>Chi trovi seduto<br>ai tavoli con te</h2>
+      <p class="lead">Imprenditori, avvocati, commercialisti, professionisti e consulenti
+        con <strong>reti verificate</strong> ed <strong>esperienza nella messa a leva di reti B2B</strong>.
+        Persone che sanno già come si apre una porta a qualcuno, e lo fanno per mestiere.</p>
     </div>
 
-    <div class="tool">
-      <div class="tool-head">
-        <h3>Chi può aprirti le porte</h3>
-        <p>Dati reali estratti dalla rete MigaMATCH · 2.142 connettori profilati · aggiornamento 17 agosto 2026</p>
-      </div>
-      <div class="tool-body">
-        <p class="tool-step">1 · Scegli uno o più settori che vuoi raggiungere</p>
-        <div class="chips" id="chips"></div>
-
-        <p class="tool-step" style="margin-top:26px">2 · Che dimensione hanno le aziende che ti interessano? <span style="text-transform:none;letter-spacing:0;font-weight:600;color:#8B87A6">(facoltativo)</span></p>
-        <div class="chips" id="chips-dim"></div>
-        <p style="font-size:.8rem;color:#8B87A6;margin:10px 0 0">Le percentuali di questa riga sono
-          calcolate sui 987 connettori che hanno compilato il campo, non sull'intera rete.</p>
-
-        <p style="font-size:.84rem;color:#8B87A6;margin:16px 0 0">
-          <button id="reset" style="background:none;border:0;color:var(--gold-dk);font-weight:700;
-            cursor:pointer;padding:0;font-size:.84rem;text-decoration:underline">Azzera la selezione</button>
-        </p>
-
-        <div class="tool-out" id="out">
-          <p class="tool-empty">Seleziona almeno un settore qui sopra per vedere chi, in sala, ci può entrare per te.</p>
-        </div>
-      </div>
+    <div class="grid g3">
+      <div class="card"><h3>Imprenditori</h3>
+        <p style="margin:0">Chi guida un'azienda e sa che i migliori clienti, fornitori e soci arrivano da una presentazione, non da una telefonata a freddo.</p></div>
+      <div class="card"><h3>Avvocati</h3>
+        <p style="margin:0">Entrano nelle decisioni più delicate delle imprese: sanno chi sta crescendo, chi sta cambiando e chi ha bisogno di cosa.</p></div>
+      <div class="card"><h3>Commercialisti</h3>
+        <p style="margin:0">Vedono ogni mese i numeri di decine di imprenditori, e sanno quale di loro ha il problema che tu risolvi.</p></div>
+      <div class="card"><h3>Professionisti</h3>
+        <p style="margin:0">Hanno un portafoglio di clienti che si fidano di loro, e una frase che vale più di dieci campagne: «devi conoscere una persona».</p></div>
+      <div class="card"><h3>Consulenti</h3>
+        <p style="margin:0">Lavorano dentro le aziende, accanto a chi decide, e sanno quando è il momento giusto per una presentazione.</p></div>
+      <div class="card" style="border-color:var(--gold);background:#FFFBF0"><h3>Tutti con una rete vera</h3>
+        <p style="margin:0">Nessuno entra per caso: ognuno ha almeno uno dei <a href="#requisiti" style="color:var(--gold-dk);font-weight:700">quattro requisiti</a> di accesso.</p></div>
     </div>
 
     <div class="cta-block">
-      <a href="#biglietti" class="btn big">HO VISTO ABBASTANZA, VOGLIO ESSERCI →</a>
+      <a href="#biglietti" class="btn big">VOGLIO SEDERMI CON LORO →</a>
     </div>
   </div>
 </section>
 
 <!-- ══════════ NUMERI / PROVA ══════════ -->
+<!-- Numeri di Forum Connections Milano, 17 ottobre 2026, estratti dal DB di
+     produzione di MigaMATCH e consegnati da Oscar il 20 dicembre 2026.
+     Tre cautele che valgono anche per chi li riusa altrove:
+     - il 26 a testa va scritto sempre «in 4 sessioni»: Rimini ne aveva 6 e 42
+       incontri, e senza la precisazione sembra un calo;
+     - lo zero concorrenti e' calcolato sul piano tavoli definitivo (123
+       persone), cioe' la disposizione decisa la mattina, non chi si e' seduto;
+     - gli impegni mantenuti sono 21 su 30 chiusi, con 81 ancora aperti: per
+       questo si scrive «2 su 3 di quelli gia' arrivati a scadenza».
+     Gli acquisti fatti dopo il forum sul sito sono dati interni e non vanno
+     in pagina. -->
 <section class="sec-dark">
   <div class="wrap">
     <div class="narrow" style="text-align:center;margin-bottom:36px">
       <p class="kicker" style="color:var(--gold)">Non fidarti della promessa. Guarda i numeri.</p>
-      <h2>Cosa è successo davvero<br>all'ultima edizione</h2>
-      <p>Rimini, maggio 2025. 220 partecipanti. L'algoritmo ha analizzato
-        <strong>24.200 combinazioni</strong> e ha composto i tavoli uno per uno.
-        Questi sono i risultati misurati, non le sensazioni a caldo.</p>
-
-      <div class="vid" style="max-width:820px;margin:34px auto 0">
-        <div class="ratio"><iframe src="https://www.youtube.com/embed/QoE5BIXjjTY"
-          title="Forum Connections — Speed Meeting B2B con algoritmo AIRA, Rimini"
-          allowfullscreen loading="lazy"></iframe></div>
-        <div class="cap">Forum Connections Rimini — la giornata vista da dentro</div>
-      </div>
+      <h2>Cosa è successo davvero<br>a Milano, il 17 ottobre 2026</h2>
+      <p><strong>118 imprenditori e professionisti da 45 province</strong>, 16 tavoli, 4 sessioni.
+        Questi sono i dati misurati dall'app, in sala e nelle settimane dopo.
+        <strong>E la sala era ancora aperta a tutti.</strong></p>
     </div>
 
+    <p class="kicker" style="color:var(--gold);text-align:center;margin-bottom:14px">In sala</p>
     <div class="grid g4">
-      <div class="card"><span class="num">4.608</span><strong>connessioni di valore</strong><br><span style="font-size:.88rem">generate in una sola giornata</span></div>
-      <div class="card"><span class="num">99,1%</span><strong>dei partecipanti</strong><br><span style="font-size:.88rem">ha ottenuto almeno una connessione di valore</span></div>
-      <div class="card"><span class="num">87,8%</span><strong>ne ha ottenute dieci</strong><br><span style="font-size:.88rem">o più. In un giorno.</span></div>
-      <div class="card"><span class="num">42</span><strong>persone conosciute</strong><br><span style="font-size:.88rem">a testa, in 6 round</span></div>
+      <div class="card"><span class="num">1.531</span><strong>nuove connessioni</strong><br><span style="font-size:.88rem">nate ai tavoli in un solo giorno</span></div>
+      <div class="card"><span class="num">26</span><strong>persone conosciute</strong><br><span style="font-size:.88rem">a testa in media, in 4 sessioni</span></div>
+      <div class="card"><span class="num">100%</span><strong>dei partecipanti</strong><br><span style="font-size:.88rem">con almeno una connessione</span></div>
+      <div class="card"><span class="num">197</span><strong>match chiesti</strong><br><span style="font-size:.88rem">prima di uscire dalla sala</span></div>
+    </div>
+    <p class="narrow" style="text-align:center;margin-top:22px;font-size:1.02rem">
+      Nessuno ha incontrato due volte la stessa persona, e il piano dei tavoli non ha messo
+      <strong>nessun concorrente diretto</strong> allo stesso tavolo.</p>
+
+    <p class="kicker" style="color:var(--gold);text-align:center;margin:40px 0 14px">Dopo l'evento</p>
+    <div class="grid g4">
+      <div class="card"><span class="num">240</span><strong>match nati dai tavoli</strong><br><span style="font-size:.88rem">chiesti dai partecipanti stessi</span></div>
+      <div class="card"><span class="num">86%</span><strong>dei partecipanti</strong><br><span style="font-size:.88rem">coinvolto in almeno un match</span></div>
+      <div class="card"><span class="num">127</span><strong>incontri fatti</strong><br><span style="font-size:.88rem">dopo il forum, confermati in app</span></div>
+      <div class="card"><span class="num">91,5%</span><strong>votati 4 o 5 stelle</strong><br><span style="font-size:.88rem">media 4,4 su 5</span></div>
     </div>
 
     <p class="narrow" style="text-align:center;margin-top:32px;font-size:1.12rem">
-      Più della metà di quegli incontri sono stati classificati dai partecipanti stessi come
-      <strong>incontri di valore</strong>. Prova a ottenere questo numero con otto mesi di aperitivi.</p>
+      E dopo gli incontri migliori le persone si sono prese degli impegni: di quelli già arrivati
+      a scadenza, <strong>2 su 3 sono stati mantenuti</strong>. Tutto questo con una sala aperta a tutti.
+      Quest'anno la sala la selezioniamo prima.</p>
+
+    <div style="max-width:820px;margin:44px auto 0">
+      <p class="kicker" style="color:var(--gold);text-align:center;margin-bottom:14px">L'edizione di Rimini, maggio 2025</p>
+      <div class="vid">
+        <div class="ratio"><iframe src="https://www.youtube.com/embed/QoE5BIXjjTY"
+          title="Forum Connections, Speed Meeting B2B con algoritmo AIRA, Rimini"
+          allowfullscreen loading="lazy"></iframe></div>
+        <div class="cap">Forum Connections Rimini, la giornata vista da dentro</div>
+      </div>
+    </div>
 
     <div style="max-width:820px;margin:44px auto 0">
       <p class="kicker" style="color:var(--gold);text-align:center;margin-bottom:14px">L'edizione di San Marino, novembre 2025</p>
@@ -658,7 +729,7 @@ footer a{color:#B9B3DA}
       <p class="kicker" style="color:var(--gold);text-align:center;margin-bottom:14px">Scopri cosa dicono di noi i telegiornali</p>
       <div class="vid">
         <div class="ratio"><iframe src="https://www.youtube.com/embed/UPXJFhBfc74"
-          title="TG San Marino — servizio su Forum Connections"
+          title="TG San Marino, servizio su Forum Connections"
           allowfullscreen loading="lazy"></iframe></div>
         <div class="cap">Il servizio del TG di San Marino sul Forum Connections</div>
       </div>
@@ -667,7 +738,7 @@ footer a{color:#B9B3DA}
     <div style="max-width:820px;margin:44px auto 0">
       <p class="kicker" style="color:var(--gold);text-align:center;margin-bottom:14px">La visione, in breve</p>
       <div class="vid">
-        <div class="ratio"><iframe src="https://player.vimeo.com/video/1069487225?title=0" title="Forum Connections — un nuovo modo di acquisire clienti" allowfullscreen loading="lazy"></iframe></div>
+        <div class="ratio"><iframe src="https://player.vimeo.com/video/1069487225?title=0" title="Forum Connections, un nuovo modo di acquisire clienti" allowfullscreen loading="lazy"></iframe></div>
         <div class="cap">Forum Connections: un nuovo modo di acquisire clienti con le strette di mano</div>
       </div>
     </div>
@@ -683,7 +754,7 @@ footer a{color:#B9B3DA}
       <h2>Le facce di chi c'era</h2>
       <p class="lead">Sono le interviste raccolte alle ultime edizioni, a caldo, appena usciti dalla sala.
         Nessuna è stata scritta da noi. Guardane due o tre a caso: <strong>la cosa che tornano
-        a dire tutti è la stessa</strong> — non si aspettavano di trovare quelle persone
+        a dire tutti è la stessa</strong>: non si aspettavano di trovare quelle persone
         sedute proprio lì.</p>
     </div>
 
@@ -697,35 +768,31 @@ footer a{color:#B9B3DA}
     <div class="vids" id="tg-formatori"></div>
 
     <div class="cta-block">
-      <a href="#biglietti" class="btn big">VOGLIO ESSERE NELLA PROSSIMA →</a>
+      <a href="#biglietti" class="btn big">VOGLIO ESSERE TRA I 200 →</a>
     </div>
   </div>
 </section>
 
 <!-- ══════════ ECONOMY ══════════ -->
-<section class="eco-hero">
+<section class="eco-hero" id="economy">
   <div class="wrap">
     <div style="text-align:center;max-width:900px;margin:0 auto">
-      <img src="assets/img/economy-partnership.webp" alt="MigaMATCH × Economy — Partnership editoriale esclusiva"
+      <img src="assets/img/economy-partnership.webp" alt="MigaMATCH × Economy, partnership editoriale esclusiva"
            style="border-radius:14px;margin:0 auto 30px;box-shadow:0 20px 50px rgba(0,0,0,.4)">
       <p class="kicker" style="color:#FFD87A">Media partner ufficiale dell'evento</p>
-      <h2>Economy porta i suoi lettori<br>a questo tavolo</h2>
-      <p class="lead">Forum Connections non è un evento chiuso tra addetti ai lavori.
-        <strong>Economy</strong>, il mensile di economia e impresa, è <strong>media partner ufficiale</strong>
-        e sta invitando la propria platea di imprenditori e manager a partecipare.</p>
+      <h2>Economy non è un logo<br>in fondo alla locandina</h2>
+      <p class="lead"><strong>Economy</strong>, il mensile di economia e impresa, è <strong>media partner ufficiale</strong>
+        del Forum, firma lo speciale <strong>«Capitale Relazionale»</strong> e sale sul palco
+        a presentare i <strong>Relationship Economy Awards</strong>.</p>
     </div>
 
     <div class="eco-card narrow">
       <h3 style="color:#fff">Cosa significa concretamente per te</h3>
       <ul class="bul">
-        <li><strong>Cambia la qualità della sala.</strong> Ai tavoli non siedono solo consulenti e agenti: arrivano imprenditori portati da una testata che parla al vertice delle PMI italiane.</li>
+        <li><strong>Cambia la qualità della sala.</strong> Una parte dei 200 posti va a chi è intervistato nel libro e agli invitati speciali di Economy: imprenditori e manager che la testata ha scelto di raccontare.</li>
         <li><strong>Cambia il tipo di conversazione.</strong> Chi arriva da Economy ha letto l'inchiesta sulla reciprocità garantita e sull'ingegneria relazionale. Sa già di cosa si parla: non devi spiegarglielo tu.</li>
-        <li><strong>Cambia il tuo posizionamento.</strong> Essere in quella sala il 17 ottobre significa essere dove una testata economica nazionale ha deciso di mandare i suoi lettori migliori.</li>
+        <li><strong>Cambia il tuo posizionamento.</strong> Essere in quella sala il 23 ottobre significa essere dove una testata economica nazionale premia il capitale relazionale del Paese.</li>
       </ul>
-      <p style="margin:16px 0 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.16)">
-        <strong style="color:#FFD87A">E il direttore sale sul palco.</strong> <strong>Sergio Luciano</strong>
-        interviene di persona il 17 ottobre sull'importanza delle relazioni B2B: la partnership
-        non è un logo in fondo alla locandina.</p>
       <p style="font-size:.9rem;color:#AEBBD8;margin-bottom:0"><em>La rubrica dedicata all'ingegneria relazionale
         e alla reciprocità garantita è ospitata sulle pagine di Economy nell'ambito della partnership editoriale
         esclusiva siglata il 1° luglio 2026.</em></p>
@@ -736,12 +803,12 @@ footer a{color:#B9B3DA}
 <!-- ══════════ COSA SUCCEDE ══════════ -->
 <section>
   <div class="wrap narrow">
-    <p class="kicker">Come funziona la giornata</p>
-    <h2>Quattro round. Tre domande.<br>Zero chiacchiere da ascensore.</h2>
+    <p class="kicker">Come funzionano i tavoli</p>
+    <h2>Due round. Tre domande.<br>Zero chiacchiere da ascensore.</h2>
 
-    <p class="lead">Ogni partecipante fa <strong>4 giri di speed meeting</strong> a tavoli da 10 persone.
+    <p class="lead">Ogni partecipante fa <strong>2 giri di speed meeting</strong> da 45 minuti a tavoli da 10 persone.
       Ogni tavolo è composto da MigaMATCH. E dentro ogni round si parla con una struttura precisa,
-      cronometrata, che nessuno può aggirare — nemmeno quello che parlerebbe per undici minuti.</p>
+      cronometrata, che nessuno può aggirare: nemmeno quello che parlerebbe per undici minuti.</p>
 
     <div class="grid g3" style="margin:30px 0">
       <div class="card">
@@ -763,237 +830,115 @@ footer a{color:#B9B3DA}
 
     <p>Quel terzo giro è il cuore di tutto ed è il motivo per cui questa giornata funziona
       dove le altre falliscono. <strong>Ti obbliga a ragionare da connettore, non da venditore.</strong>
-      Non devi dare referenze sul momento: devi solo dire a chi hai di fronte
-      <em>«guarda, io nel tuo settore ci posso entrare»</em>. Da lì parte tutto il resto.</p>
+      In una sala dove tutti sono già connettori, è il giro in cui le porte si aprono davvero.</p>
 
     <div class="quote">
-      Quante volte hai consigliato un'azienda, un prodotto, un fornitore — e non hai ricevuto
+      Quante volte hai consigliato un'azienda, un prodotto, un fornitore, e non hai ricevuto
       assolutamente nulla in cambio? Qui la reciprocità non è buona educazione:
-      <strong>è procedurizzata</strong>. E per ogni affare concluso è previsto un ritorno economico.
+      <strong>è procedurizzata</strong>.
       <cite>Il Motore della Reciprocità</cite>
     </div>
   </div>
 </section>
 
 <!-- ══════════ PROGRAMMA ══════════ -->
-<section class="sec-navy">
+<section class="sec-navy" id="programma">
   <div class="wrap narrow">
-    <p class="kicker" style="color:var(--gold)">17 Ottobre 2026 · UNA Hotels Expo Fiera Milano</p>
+    <p class="kicker" style="color:var(--gold)">Sabato 23 Ottobre 2027 · Milano</p>
     <h2>Il programma della giornata</h2>
-    <p style="font-size:.95rem;color:#D8D3F0;margin-bottom:22px"><strong style="color:var(--gold)">Mastro Cerimonia: Sara Bortolozzo.</strong> Conduce la giornata dal palco, dal check-in alla chiusura.</p>
+    <p style="font-size:.95rem;color:#D8D3F0;margin-bottom:22px"><strong style="color:var(--gold)">Dalle 11:00 alle 17:30.</strong> Conduce dal palco Sara Bortolozzo.</p>
     <ul class="prog">
-      <li><span class="t">09:00</span><span>Apertura del check-in, con Ines Olshevska al pianoforte.</span></li>
-      <li><span class="t">09:30</span><span><strong>Apertura e benvenuto</strong> con Sara Bortolozzo e Oscar Dalvit.</span></li>
-      <li><span class="t">09:45</span><span><strong>Le relazioni B2B</strong>: Sergio Luciano, Direttore di Economy (in video), e Massimiliano Degiovanni, Responsabile Sezione Franchising e PMI di Economy Group.</span></li>
-      <li><span class="t">10:00</span><span><strong>«Hai solo 60 secondi»</strong> con Giuseppe Tringali e Lisa Marie Gelhaus.</span></li>
-      <li><span class="t">10:20</span><span>Le regole dello speed meeting, con Oscar Dalvit.</span></li>
-      <li class="giro"><span class="t">10:30</span><span><strong>1° giro di Speed Meeting</strong> su tavoli da 10.</span></li>
-      <li class="pausa"><span class="t">11:05</span><span>Pausa.</span></li>
-      <li><span class="t">11:15</span><span>Antonio Pasqualin presenta la partnership con la fiera <a href="https://www.blockchainrevolution.it/" target="_blank" rel="noopener">AI Digital Tech</a> di Bergamo e i Forum Connections Local.</span></li>
-      <li><span class="t">11:30</span><span><strong>AI Commercialista</strong> con Simone Brancozzi.</span></li>
-      <li><span class="t">11:45</span><span><strong>Workshop di comunicazione efficace</strong> con Lisa Marie Gelhaus.</span></li>
-      <li class="giro"><span class="t">12:00</span><span><strong>2° giro di Speed Meeting</strong> su tavoli da 10.</span></li>
-      <li><span class="t">12:35</span><span>L'artista Matteo Ferretti: <strong>le relazioni nel mondo del lusso e dell'arte</strong>.</span></li>
-      <li class="pausa"><span class="t">12:45</span><span><strong>Pranzo networking</strong>, incluso nel biglietto.</span></li>
-      <li><span class="t">14:00</span><span><strong>Speech centrale: «Il Talento al Centro»</strong> con Andrea Colombo.</span></li>
-      <li><span class="t">14:25</span><span><strong>L'importanza del feedback</strong> con Katia Burdet.</span></li>
-      <li class="giro"><span class="t">14:45</span><span><strong>3° giro di Speed Meeting</strong> su tavoli da 10.</span></li>
-      <li><span class="t">15:15</span><span><strong>«Diventa autore del tuo libro»</strong> con Emanuele Properzi, partner dell'evento.</span></li>
-      <li><span class="t">15:30</span><span>Intervista a Giuseppe Palma: <strong>le relazioni in Europa e a Bruxelles</strong>.</span></li>
-      <li><span class="t">15:40</span><span><strong>Il crowdfunding di MigaMATCH</strong> con Stefania Spadafora, Chief Investment Officer.</span></li>
-      <li class="pausa"><span class="t">15:50</span><span>Pausa.</span></li>
-      <li><span class="t">16:05</span><span><strong>AI e relazioni</strong> con Giando Santamaria.</span></li>
-      <li><span class="t">16:30</span><span><strong>BUSINESS RADAR: La nuova vetrina e l'offerta OMNIA</strong> con Oscar Dalvit.</span></li>
-      <li class="giro"><span class="t">16:50</span><span><strong>4° giro di Speed Meeting</strong> su tavoli da 10.</span></li>
-      <li class="pausa"><span class="t">17:20</span><span>Pausa.</span></li>
-      <li><span class="t">17:30</span><span><strong>MigaMATCH: come usare l'app al meglio e come rendere profittevoli i match B2B</strong> con Oscar Dalvit: strategia nelle relazioni e uso dell'AI per analizzare e imparare.</span></li>
-      <li><span class="t">17:50</span><span><strong>La privacy in MigaMATCH</strong> con Clementina Baroni.</span></li>
-      <li><span class="t">18:00</span><span><strong>Dietro le quinte dell'AI e dell'automazione nelle aziende</strong> con Ivan Lao e Oscar Dalvit.</span></li>
-      <li><span class="t">18:30</span><span><strong>«Aiutiamoci»</strong>: come fare squadra con Segnalazione Vincente, con Oscar Dalvit.</span></li>
-      <li><span class="t">18:45</span><span>Premiazione dei Founder e dei Visionary, interventi finali e chiusura dell'evento.</span></li>
-      <li><span class="t">19:00</span><span><strong>Open networking</strong> al bar.</span></li>
+      <li class="pausa"><span class="t">10:30</span><span>Apertura del check-in e <strong>welcome coffee</strong>.</span></li>
+      <li><span class="t">11:00</span><span><strong>Apertura e benvenuto</strong> con Sara Bortolozzo e Oscar Dalvit.</span></li>
+      <li><span class="t">11:15</span><span><strong>«Hai solo 60 secondi»</strong> con Giuseppe Tringali e Lisa Marie Gelhaus.</span></li>
+      <li><span class="t">11:35</span><span>Intervento di un partner dell'evento.</span></li>
+      <li><span class="t">11:45</span><span>Le regole dello speed meeting, con Oscar Dalvit.</span></li>
+      <li class="giro"><span class="t">11:55</span><span><strong>1° giro di Speed Meeting</strong> su tavoli da 10.</span></li>
+      <li class="pausa"><span class="t">12:40</span><span><strong>Pranzo networking</strong>, incluso nel biglietto.</span></li>
+      <li><span class="t">13:55</span><span>Intervento di un partner dell'evento.</span></li>
+      <li class="giro"><span class="t">14:05</span><span><strong>2° giro di Speed Meeting</strong> su tavoli da 10.</span></li>
+      <li class="pausa"><span class="t">14:50</span><span>Pausa caffè e networking libero.</span></li>
+      <li class="giro"><span class="t">15:15</span><span><strong>Relationship Economy Awards: la premiazione.</strong></span></li>
+      <li><span class="t">16:15</span><span>Foto con i premiati, interventi finali e chiusura.</span></li>
+      <li class="pausa"><span class="t">16:30</span><span><strong>Open networking al bar</strong>, consumazioni incluse nel biglietto.</span></li>
+      <li><span class="t">17:30</span><span>Fine dell'evento.</span></li>
     </ul>
-    <p style="font-size:.87rem;color:#A9A3CE;margin-top:20px"><em>Gli orari possono subire lievi variazioni.</em></p>
+    <p style="font-size:.87rem;color:#A9A3CE;margin-top:20px"><em>Gli orari possono subire lievi variazioni. I partner dell'evento li annunciamo qui appena confermati.</em></p>
   </div>
 </section>
 
 <!-- ══════════ SPEAKER ══════════ -->
-<section class="sec-alt">
+<section class="sec-alt" id="ospiti">
   <div class="wrap">
-    <div class="narrow" style="text-align:center;margin-bottom:38px">
+    <div class="narrow" style="text-align:center;margin-bottom:34px">
       <p class="kicker">Chi sale sul palco</p>
-      <h2>E chi poi si siede<br>ai tavoli con te</h2>
-      <p>Non arrivano, parlano e scappano in stazione. <strong>Interventi mirati di 15 minuti</strong>,
-        densi, e poi <strong>restano in sala</strong>: finiscono anche loro nei tavoli composti
-        dall'algoritmo, in piena filosofia Dispari.</p>
+      <h2>Il nostro ospite</h2>
     </div>
-    <div class="narrow" style="margin-bottom:34px">
+    <div class="narrow" style="margin-bottom:50px">
       <div class="card ritratto grande" style="border-color:var(--gold)">
         <img src="assets/img/sp-luciano.jpg" alt="Sergio Luciano">
         <div>
-        <p class="kicker" style="color:var(--gold-dk);margin-bottom:6px">Il direttore del nostro media partner</p>
-        <h3>Sergio Luciano — Direttore di Economy</h3>
-        <p>Dirige <strong>Economy</strong>, il mensile di economia e impresa che porta i suoi lettori
-          a questo tavolo. Sul palco un intervento breve sull'<strong>importanza delle relazioni
-          B2B</strong>: da chi le imprese italiane le racconta per mestiere, non da chi le vende.</p>
+        <p class="kicker" style="color:var(--gold-dk);margin-bottom:6px">Ospite d'onore</p>
+        <h3>Sergio Luciano, Direttore di Economy</h3>
+        <p style="margin:0">Dirige <strong>Economy</strong>, il mensile di economia e impresa che presenta
+          i <strong>Relationship Economy Awards</strong>: le imprese italiane le racconta per mestiere.</p>
         </div>
       </div>
     </div>
 
+    <p class="kicker" style="text-align:center;margin-bottom:22px">I collaboratori della giornata</p>
     <div class="grid relatori">
+      <div class="sp">
+        <img src="assets/img/sp-bortolozzo.jpg" alt="Sara Bortolozzo">
+        <h3>Sara Bortolozzo</h3>
+        <p class="role">Presentatrice</p>
+        <p>Coach della comunicazione e Master Practitioner in PNL. Conduce la giornata dal palco e tiene il tempo dei giri.</p>
+      </div>
       <div class="sp">
         <img src="assets/img/sp-dalvit.jpg" alt="Oscar Dalvit">
         <h3>Oscar Dalvit</h3>
-        <p class="role">Fondatore Segnalazione Vincente</p>
-        <p>L'Ingegneria Relazionale: un modo diverso di fare rete, misurabile e veloce.</p>
-      </div>
-      <div class="sp">
-        <img src="assets/img/sp-tringali.jpg" alt="Giuseppe Tringali">
-        <h3>Giuseppe Tringali</h3>
-        <p class="role">Imprenditore</p>
-        <p>«Hai solo 60 secondi»: la prima parola conta, e non è buongiorno.</p>
-      </div>
-      <div class="sp">
-        <img src="assets/img/sp-colombo.jpg?v=20260903" alt="Andrea Colombo">
-        <h3>Andrea Colombo</h3>
-        <p class="role">Leadership relazionale</p>
-        <p>«Il Talento nel renderci unici, attraverso le Relazioni ci da l'opportunità di esprimerlo al massimo e trasformarlo in valore per gli altri.»</p>
-      </div>
-      <div class="sp">
-        <img src="assets/img/sp-burdet.jpg" alt="Katia Burdet">
-        <h3>Katia Burdet</h3>
-        <p class="role">Manager &amp; Leader</p>
-        <p>L'importanza del feedback: chiarezza, autenticità, competenza.</p>
+        <p class="role">Ideatore del format</p>
+        <p>Fondatore di Segnalazione Vincente e padre dell'Ingegneria Relazionale. Spiega le regole dello speed meeting.</p>
       </div>
       <div class="sp">
         <img src="assets/img/sp-gellhaus.jpg" alt="Lisa Marie Gelhaus">
         <h3>Lisa Marie Gelhaus</h3>
-        <p class="role">TEDx &amp; Keynote Speaker</p>
-        <p>Public Speaking for Managers: tecniche di comunicazione efficace.</p>
+        <p class="role">Formatrice</p>
+        <p>TEDx e keynote speaker. Comunicazione efficace: come presentarsi in un minuto e lasciare la voglia di saperne di più.</p>
       </div>
       <div class="sp">
-        <img src="assets/img/sp-palma.jpg" alt="Giuseppe Palma">
-        <h3>Giuseppe Palma</h3>
-        <p class="role">Relazioni internazionali</p>
-        <p>Come si aprono porte fuori dai confini, e cosa cambia quando la rete diventa internazionale.</p>
-      </div>
-      <div class="sp">
-        <img src="assets/img/sp-pasqualin.jpg" alt="Antonio Pasqualin">
-        <h3>Antonio Pasqualin</h3>
-        <p class="role">CEO BlueChain · Economia digitale</p>
-        <p>Cofondatore del Blockchain Revolution Summit: tecnologie decentralizzate al servizio dell'economia reale.</p>
-      </div>
-      <div class="sp">
-        <img src="assets/img/sp-properzi.jpg" alt="Emanuele Properzi">
-        <h3>Emanuele Properzi</h3>
-        <p class="role">CEO di Bookness.it</p>
-        <p>Self publishing strategico e book marketing: perché il libro è lo strumento che costruisce fiducia prima ancora di stringere la mano.</p>
-      </div>
-    </div>
-
-    <div class="narrow" style="margin-top:44px">
-      <div class="card ritratto" style="border-color:var(--gold)">
-        <img src="assets/img/sp-bortolozzo.jpg" alt="Sara Bortolozzo">
-        <div>
-        <p class="kicker" style="color:var(--gold-dk);margin-bottom:6px">Mastro di cerimonia</p>
-        <h3>Sara Bortolozzo, coach della comunicazione</h3>
-        <p>Coach e formatrice, Master Practitioner in PNL: lavora con chi deve dire la cosa
-          giusta nel momento in cui conta. <strong>È lei a condurre la giornata dal palco</strong>:
-          tiene il tempo dei quattro giri e fa in modo che i sessanta secondi di ognuno
-          restino sessanta secondi di ognuno.</p>
-        </div>
-      </div>
-
-      <div class="card ritratto" style="border-color:var(--gold);margin-top:18px">
-        <img src="assets/img/sp-pietrini.jpg" alt="Andrea Pietrini">
-        <div>
-        <p class="kicker" style="color:var(--gold-dk);margin-bottom:6px">Partner del Forum</p>
-        <h3>Andrea Pietrini — YOURgroup</h3>
-        <p>Fondatore e Chairman della prima società italiana di Fractional Management:
-          <strong>300 CFO e manager fractional associati</strong>, ciascuno dentro 2–3 PMI.
-          Oltre il <strong>70% del fatturato del suo gruppo arriva da referenze</strong>: sa
-          per esperienza diretta quanto vale finire nella conversazione giusta.</p>
-        <p style="margin-bottom:0">A Milano <strong>non sale sul palco</strong>: sostiene il Forum
-          come partner e <strong>porta i manager di YOURgroup ai tavoli</strong>, seduti accanto
-          a te come tutti gli altri.</p>
-        </div>
-      </div>
-
-      <div class="card ritratto" style="border-color:var(--gold);margin-top:18px">
-        <img src="assets/img/sp-brancozzi.jpg" alt="Simone Brancozzi">
-        <div>
-        <h3>Prof. Simone Brancozzi — AI Commercialista</h3>
-        <p>Consulente scientifico di AI Commercialista. Porta in dote <strong>850 commercialisti
-          clienti</strong>, specializzati in analisi di bilancio, ottimizzazione fiscale e
-          adeguati assetti — cioè le persone che i tuoi clienti sentono prima di ogni decisione.</p>
-        </div>
-      </div>
-
-      <div class="card ritratto" style="border-color:var(--gold);margin-top:18px">
-        <img src="assets/img/sp-santamaria.jpg" alt="Giando Santamaria">
-        <div>
-        <h3>Giando Santamaria — AI e Marketing</h3>
-        <p>Imprenditore e autore, è <strong>uno dei maggiori esperti italiani di Intelligenza
-          Artificiale applicata al business</strong>. Al Forum porta il pezzo che manca a quasi
-          tutti: cosa farci, in concreto, dentro un'attività che già gira.</p>
-        </div>
-      </div>
-
-      <div class="card ritratto" style="border-color:var(--gold);margin-top:18px">
-        <img src="assets/img/sp-spadafora.jpg?v=20261011" alt="Stefania Spadafora">
-        <div>
-        <h3>Stefania Spadafora — Chief Investment Officer MigaMATCH</h3>
-        <p>Fondatrice del <strong>metodo Unicorno</strong>, con base a Montecarlo: accompagna le
-          startup a scalare a livello globale. In sala è la persona che guarda un'impresa e vede
-          dove può arrivare, non dove è ferma adesso.</p>
-        </div>
+        <img src="assets/img/sp-tringali.jpg" alt="Giuseppe Tringali">
+        <h3>Giuseppe Tringali</h3>
+        <p class="role">Formatore</p>
+        <p>«Hai solo 60 secondi»: la prima parola conta, e non è buongiorno.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ══════════ AZIENDE ══════════ -->
-<section>
+<!-- ══════════ OSPITI D'ONORE AI TAVOLI ══════════ -->
+<!-- Segnaposto voluti: Oscar vuole la sezione visibile da subito e la
+     compila man mano che gli ospiti d'onore confermano. Per annunciarne uno
+     si sostituisce un .sp.attesa con una scheda .sp normale (foto quadrata
+     400x400 in assets/img/sp-<cognome>.jpg) e si aggiunge il nome in llms.txt. -->
+<section id="ospiti-tavoli">
   <div class="wrap">
     <div class="narrow" style="text-align:center;margin-bottom:34px">
-      <p class="kicker">Il gruppo dei Dispari</p>
-      <h2>Il 38% della sala<br>sono aziende da 1 a 50 milioni</h2>
-      <p class="lead">Questa è la differenza strutturale. Gli altri network mettono insieme
-        «aziende con aziende» o «professionisti con professionisti». <strong>Noi mescoliamo</strong>:
-        agenti, consulenti e professionisti seduti accanto a imprenditori e manager di aziende vere.
-        È da lì che nascono le sinergie che tra pari non nascerebbero mai.</p>
-      <p>Ogni azienda partner arriva con il proprio <strong>Referral Director</strong>: la persona
-        incaricata di ascoltarti, capire cosa cerchi e ricambiare. <strong>Conoscerne 20 significa
-        affacciarsi su una rete di almeno 40.000 persone.</strong></p>
+      <p class="kicker">Ospiti d'onore ai tavoli</p>
+      <h2>E chi poi si siede<br>ai tavoli con te</h2>
+      <p class="lead">Grandi imprenditori che non salgono sul palco: <strong>si siedono ai tavoli</strong>,
+        nei giri composti dall'algoritmo, come tutti gli altri. Li annunciamo qui uno alla volta.</p>
     </div>
-    <div class="logos">
-      <img src="assets/img/partner-bookness.jpg" alt="Bookness">
-      <img src="assets/img/partner-contributi-regione-partners.jpg" alt="Contributi Regione Partners">
-      <img src="assets/img/partner-digitalificio.jpg" alt="Digitalificio">
-      <img src="assets/img/partner-ferrioli-fabbro.jpg" alt="Ferioli Fabbro">
-      <img src="assets/img/partner-festival-cinema-pompei.jpg" alt="Festival del Cinema di Pompei">
-      <img src="assets/img/partner-hi-skill.jpg" alt="Hi-Skill">
-      <img src="assets/img/partner-il-sole-immobiliare.jpg" alt="Il Sole Immobiliare">
-      <img src="assets/img/partner-invictus-aziende.jpg" alt="Invictus">
-      <img src="assets/img/partner-italtetti.jpg" alt="Italtetti">
-      <img src="assets/img/partner-kosmoprint.jpg" alt="Kosmoprint">
-      <img src="assets/img/partner-liberta-finanziaria.jpg" alt="Libertà Finanziaria">
-      <img src="assets/img/partner-manutenzione-tetto.jpg" alt="Manutenzione Tetto">
-      <img src="assets/img/partner-the-bridge-strategy.jpg" alt="The Bridge Strategy">
-      <img src="assets/img/partner-yes-we-work.jpg" alt="Yes We Work">
-    </div>
-  </div>
-</section>
 
-<!-- ══════════ PARTNER TECNICI ══════════ -->
-<section class="sec-partner" id="partner-tecnici">
-  <div class="wrap">
-    <div class="ptec">
-      <p class="lbl">Partner tecnici</p>
-      <a class="item" href="https://www.bookness.it" target="_blank" rel="noopener">
-        <img src="assets/img/logo-bookness.png" alt="Bookness — il Tuo Libro x il Tuo Business">
-        <span>Diventa Autore del tuo libro Business in 30 giorni</span>
-      </a>
+    <div class="grid relatori">
+      <div class="sp attesa"><div class="foto" aria-hidden="true">?</div>
+        <h3>Ospite d'onore</h3><p class="role">Annuncio in arrivo</p></div>
+      <div class="sp attesa"><div class="foto" aria-hidden="true">?</div>
+        <h3>Ospite d'onore</h3><p class="role">Annuncio in arrivo</p></div>
+      <div class="sp attesa"><div class="foto" aria-hidden="true">?</div>
+        <h3>Ospite d'onore</h3><p class="role">Annuncio in arrivo</p></div>
+      <div class="sp attesa"><div class="foto" aria-hidden="true">?</div>
+        <h3>Ospite d'onore</h3><p class="role">Annuncio in arrivo</p></div>
     </div>
   </div>
 </section>
@@ -1004,18 +949,13 @@ footer a{color:#B9B3DA}
     <p class="kicker" style="color:var(--gold)">Cosa ti porti a casa</p>
     <h2>Non un mazzo di biglietti da visita</h2>
     <ul class="bul">
-      <li><strong>36 incontri calcolati, non 36 incontri casuali.</strong> Persone selezionate da 4 milioni di parametri perché possono davvero servirti — e a cui tu puoi davvero servire.</li>
-      <li><strong>L'equivalente di sei mesi di networking B2B, in un giorno solo.</strong> Quattro giri di speed meeting da dieci persone: prova a incontrarne 36 in target con gli aperitivi, e conta i mesi.</li>
-      <li><strong>La mappa di chi può presentarti i tuoi clienti.</strong> Esci sapendo esattamente chi, in quella sala, ha la chiave dei settori che ti interessano.</li>
-      <li><strong>Formazione vera sull'arte delle relazioni.</strong> Tecniche contro-intuitive di ingegneria relazionale, alternate alla palestra continua degli speed meeting.</li>
-      <li><strong>Il Motore della Reciprocità.</strong> Aiuti un'azienda partner a chiudere un affare, e quell'azienda è istruita per ricambiarti con un contatto chiave.</li>
-      <li><strong>Una fonte di reddito nuova.</strong> Per ogni affare concluso è previsto un ritorno economico: in denaro o in buoni merce.</li>
-      <li><strong>MigaMATCH in tasca.</strong> I match continuano ad arrivarti anche dopo, quando sei tornato in ufficio.</li>
-      <li><strong>Il pranzo networking.</strong> Perché anche a tavola l'algoritmo ha deciso chi ti siede accanto.</li>
+      <li><strong>18 incontri calcolati, tutti con connettori.</strong> Persone selezionate prima per requisiti, poi da 4 milioni di parametri, perché possono davvero servirti e tu puoi davvero servire a loro.</li>
+      <li><strong>Una sala che non trovi altrove.</strong> 200 persone con una rete B2B dimostrata, gli intervistati di «Capitale Relazionale» e gli invitati di Economy.</li>
+      <li><strong>Un posto ai Relationship Economy Awards.</strong> Sei nella sala dove vengono premiati i migliori connettori e le imprese certificate.</li>
+      <li><strong>La mappa di chi può presentarti i tuoi clienti.</strong> Esci sapendo chi, in quella sala, ha la chiave dei settori che ti interessano.</li>
+      <li><strong>Il Motore della Reciprocità.</strong> Aiuti un'azienda della rete a chiudere un affare, e quell'azienda è istruita per ricambiarti con un contatto chiave.</li>
+      <li><strong>Pranzo e open networking inclusi.</strong> Anche a tavola e al bar, le persone giuste sono già nella stanza.</li>
     </ul>
-    <div style="text-align:center;margin-top:34px">
-      <img src="assets/img/albo-segnalatori.png" alt="Patrocinato dall'Albo dei Segnalatori" style="max-width:340px;margin:0 auto;background:#fff;padding:12px;border-radius:10px">
-    </div>
   </div>
 </section>
 
@@ -1023,43 +963,44 @@ footer a{color:#B9B3DA}
 <section class="sec-gold" id="biglietti">
   <div class="wrap">
     <div class="narrow" style="text-align:center">
-      <p class="kicker">Milano · Sabato 17 Ottobre 2026</p>
-      <h2>Prendi il tuo posto<br>al tavolo giusto</h2>
-      <p class="lead">Il biglietto è <strong>199 €</strong>, pranzo incluso. I posti sono 250.</p>
+      <p class="kicker">Milano · Sabato 23 Ottobre 2027</p>
+      <h2>Uno dei 200 posti<br>può essere tuo</h2>
+      <p class="lead">Il biglietto è <strong>249 €</strong>, pranzo e open bar inclusi. I posti sono 200,
+        riservati a chi ha <a href="#requisiti" style="color:var(--gold-dk);font-weight:700">almeno uno dei quattro requisiti</a>.</p>
     </div>
 
     <div class="price-grid narrow" style="max-width:340px">
-      <a href="https://auto.migamatch.com/shop?sku=MM_FORUM_MI_20261017" class="price on" data-fino="2026-10-17" data-cta="checkout">
-        <span class="amt">199 €</span>
-        <p class="when">Fino al 17 ottobre<br>pranzo incluso</p>
+      <a href="https://auto.migamatch.com/shop?sku=MM_FORUM_MI_20271023&amp;add=1" class="price on" data-fino="2027-10-23" data-cta="checkout">
+        <span class="amt">249 €</span>
+        <p class="when">Fino al 23 ottobre<br>pranzo e open bar inclusi</p>
       </a>
     </div>
 
     <div class="cta-block">
-      <a href="https://auto.migamatch.com/shop?sku=MM_FORUM_MI_20261017" class="btn big" data-cta="checkout">
-        SÌ, VOGLIO IL MIO POSTO A <span data-prezzo>199 €</span> →
+      <a href="https://auto.migamatch.com/shop?sku=MM_FORUM_MI_20271023&amp;add=1" class="btn big" data-cta="checkout">
+        SÌ, VOGLIO IL MIO POSTO A <span data-prezzo>249 €</span> →
       </a>
-      <p class="btn-sub">Pranzo incluso · 36 incontri garantiti · App MigaMATCH inclusa<br>
+      <p class="btn-sub">200 posti · Accesso su requisiti · Se non li hai, rimborso del 100%<br>
 <span style="font-size:.78rem">Vendita riservata a titolari di partita IVA. Se sei dipendente puoi indicare la partita IVA dell'azienda per cui lavori.</span></p>
-
-      <div class="bonus-match narrow">
-        <span class="tag">Incluso nell'iscrizione</span>
-        <p><strong>Non devi crederci sulla parola.</strong> Appena ti iscrivi ti profili su MigaMATCH
-          e ricevi <strong>un match gratuito</strong>: l'algoritmo lavora sul tuo profilo e ti dà il primo
-          abbinamento prima ancora del 17 ottobre.</p>
-      </div>
     </div>
 
     <div class="narrow card" style="background:#fff;margin-top:16px">
       <h3>Cosa è incluso nel biglietto</h3>
       <ul class="bul" style="margin-bottom:0">
-        <li>L'intera giornata: 4 giri di speed meeting a tavoli da 10, <strong>36 incontri garantiti</strong></li>
-        <li><strong>Il pranzo networking</strong>, con sessione dedicata a tavola</li>
-        <li>Tutti gli interventi formativi sull'ingegneria relazionale</li>
-        <li>L'accesso all'<strong>app MigaMATCH</strong> con il tuo profilo e i tuoi match</li>
-        <li><strong>Un match gratuito appena ti iscrivi</strong>: ti profili su MigaMATCH e l'algoritmo ti dà subito il primo abbinamento, per provare il networking AI prima dell'evento</li>
-        <li>L'accesso al canale Telegram esclusivo per conoscersi già prima dell'evento</li>
+        <li>Il <strong>welcome coffee</strong> all'apertura del check-in</li>
+        <li><strong>2 giri di speed meeting</strong> a tavoli da 10 composti da MigaMATCH: <strong>18 incontri</strong></li>
+        <li><strong>Il pranzo networking</strong> e la pausa caffè del pomeriggio</li>
+        <li>Gli interventi sul palco e la premiazione dei <strong>Relationship Economy Awards</strong></li>
+        <li><strong>L'open networking al bar</strong>, con le consumazioni incluse</li>
       </ul>
+    </div>
+
+    <div class="narrow card" style="background:#fff;margin-top:16px;border-color:var(--gold-dk)">
+      <h3>Come funziona la verifica dei requisiti</h3>
+      <p>Quando inserisci il tuo nominativo il sistema verifica i requisiti, e lo staff si riserva
+        un controllo su ogni iscrizione. <strong>Se non rientri in nessuno dei quattro requisiti,
+        ti rimborsiamo il 100% del biglietto.</strong></p>
+      <p style="margin:0;font-size:.95rem">Hai dubbi? <a href="https://wa.me/393382915378?text=Vorrei%20sapere%20se%20ho%20i%20requisiti%20per%20Forum%20Connections%202027." target="_blank" rel="noopener" style="color:var(--gold-dk);font-weight:700">Chiedi prima su WhatsApp</a>.</p>
     </div>
   </div>
 </section>
@@ -1071,62 +1012,58 @@ footer a{color:#B9B3DA}
     <h2>Domande legittime</h2>
 
     <details open>
-      <summary>Ho già provato un altro Forum Connections. Perché questo è diverso?</summary>
-      <p>Rispetto alle altre edizioni <strong>questa è la prima organizzata con l'app MigaMATCH</strong>.
-        Per chi ci segue e l'ha già scaricata il salto quantico si capisce subito.
-        Se hai dubbi, <strong>scarica l'app e provala</strong>: ti regala un match immediato e di qualità.
-        Poi immagina cosa farà dal vivo, con le 36 persone che ti farà incontrare in una sola giornata.</p>
+      <summary>Ho già partecipato a un Forum Connections. Cosa cambia quest'anno?</summary>
+      <p>Tre cose. <strong>La sala è su selezione</strong>: entra solo chi ha almeno uno dei quattro
+        requisiti, e i posti sono 200. <strong>La giornata è più corta e più densa</strong>: dalle 11:00
+        alle 17:30, con due giri di speed meeting da 45 minuti. E nel pomeriggio ci sono
+        <strong>i Relationship Economy Awards</strong>, presentati da Economy.</p>
     </details>
 
     <details>
-      <summary>Come faccio ad arrivare preparato invece che improvvisare?</summary>
-      <p>Dentro l'app MigaMATCH c'è una <strong>potente Academy</strong> che ti porta all'evento nella
-        forma migliore: <strong>micro-lezioni da massimo 5 minuti</strong>, ad alto valore aggiunto.
-        Niente corsi da venti ore che non finirai mai. Cinque minuti alla volta, quando hai cinque minuti,
-        e arrivi al 17 ottobre sapendo esattamente cosa dire nei tre round e come sfruttarli.</p>
+      <summary>Quali sono esattamente i requisiti?</summary>
+      <p>Ne basta uno:</p>
+      <ul class="bul">
+        <li>avere una qualifica <strong>Master o superiore</strong> in MigaMATCH;</li>
+        <li>dimostrare di avere <strong>un'importante rete relazionale</strong> ed esperienza di rete B2B;</li>
+        <li>essere tra gli <strong>intervistati del libro «Capitale Relazionale»</strong>, allegato al Sole 24 ORE;</li>
+        <li>essere un <strong>invitato speciale</strong> di MigaMATCH o di Economy.</li>
+      </ul>
     </details>
 
     <details>
-      <summary>Perché non dovrebbe essere il solito evento di networking?</summary>
-      <p>Perché in tutti gli altri il tuo posto a sedere è una casualità, e qui è il risultato di
-        oltre 4 milioni di parametri incrociati. È l'unica differenza che conta davvero — e cambia tutto.
-        A Rimini il 99,1% dei partecipanti ha ottenuto almeno una connessione di valore e l'87,8% ne ha
-        ottenute almeno dieci. Non sono percentuali che si ottengono per caso.</p>
+      <summary>E se compro il biglietto e poi non ho i requisiti?</summary>
+      <p>Ti rimborsiamo il <strong>100% del biglietto</strong>. Il sistema verifica i requisiti quando
+        inserisci il tuo nominativo, e lo staff si riserva un controllo su ogni iscrizione: se non rientri
+        in nessuno dei quattro, il rimborso è integrale. Se preferisci saperlo prima,
+        <a href="https://wa.me/393382915378?text=Vorrei%20sapere%20se%20ho%20i%20requisiti%20per%20Forum%20Connections%202027." target="_blank" rel="noopener" style="color:var(--gold-dk);font-weight:700">scrivici su WhatsApp</a>.</p>
+    </details>
+
+    <details>
+      <summary>Perché solo 200 posti?</summary>
+      <p>Perché il valore di un tavolo lo decide chi ci siede. Con 200 persone selezionate,
+        a tavoli da 10, ogni incontro è con qualcuno che ha già una rete B2B vera. Preferiamo una sala
+        più piccola in cui ogni posto conta, a una sala grande in cui metà degli incontri vanno sprecati.</p>
+    </details>
+
+    <details>
+      <summary>Cosa sono i Relationship Economy Awards?</summary>
+      <p>Sono i premi che <strong>Economy</strong> assegna ai migliori connettori e alle imprese
+        certificate MigaMATCH: il Gran Galà d'Autunno del Capitale Relazionale. La premiazione è
+        dalle 15:15 alle 16:15, nella stessa sala, e il biglietto la comprende.</p>
     </details>
 
     <details>
       <summary>Io non sono bravo a fare networking. Mi bloccherò.</summary>
       <p>È esattamente il motivo per cui i round sono cronometrati e strutturati in tre domande fisse.
         Non devi inventarti niente, non devi «rompere il ghiaccio»: sai già cosa dire e quando.
-        In più ci sono tutor in sala e la giornata alterna formazione pratica a sessioni di applicazione
-        immediata. Chi è timido, qui, è avvantaggiato rispetto agli aperitivi liberi.</p>
+        Chi è timido, qui, è avvantaggiato rispetto agli aperitivi liberi.</p>
     </details>
 
     <details>
-      <summary>Chi ci sarà davvero? Non voglio ritrovarmi tra soli venditori.</summary>
-      <p>Il 72% sono agenti, professionisti e consulenti; il 28% imprenditori e manager di aziende
-        da 1 a 50 milioni di euro. E soprattutto: grazie alla partnership con Economy, arriva
-        una quota di imprenditori portati direttamente dalla testata. Usa il tool qui sopra per
-        vedere, settore per settore, chi nella rete ha influenza dove serve a te.</p>
-    </details>
-
-    <details>
-      <summary>Non conosco nessuno. Mi sentirò fuori posto.</summary>
-      <p>Nessuno conosce nessuno: è il punto di partenza di tutti. Ma dopo l'iscrizione entri nel
-        canale Telegram esclusivo, dove le presentazioni iniziano settimane prima dell'evento.
-        E il primo round di ogni tavolo è letteralmente dedicato a chi sei e cosa fai.</p>
-    </details>
-
-    <details>
-      <summary>Chi viene all'evento? Quante aziende raggiungo davvero?</summary>
-      <p>Professionisti, avvocati, consulenti, agenti e imprenditori che <strong>parlano ogni
-        giorno con i clienti che cerchi</strong>, ne hanno la fiducia e sono pronti a
-        presentarteli se trovate una sinergia.</p>
-      <p>Ognuno di loro porta in media 250 contatti business. Per 250 partecipanti fanno
-        <strong>62.500 aziende di primo livello in oltre venti settori</strong>. Qui non trovi
-        il tuo cliente: trovi chi ci parla già.</p>
-      <p>Con il tool qui sopra vedi, settore per settore, chi in quella sala ha influenza dove
-        serve a te.</p>
+      <summary>Come faccio ad arrivare preparato invece che improvvisare?</summary>
+      <p>Dentro l'app MigaMATCH c'è una <strong>Academy</strong> con <strong>micro-lezioni da massimo
+        5 minuti</strong>. Niente corsi da venti ore che non finirai mai: cinque minuti alla volta,
+        e arrivi all'evento sapendo esattamente cosa dire nei tre round e come sfruttarli.</p>
     </details>
 
     <details>
@@ -1141,21 +1078,22 @@ footer a{color:#B9B3DA}
       <p>È l'obiezione più comune ed è basata su un equivoco. I tuoi clienti non vanno agli eventi
         di networking il sabato: lavorano. Ma il loro commercialista sì. Il loro consulente del lavoro sì.
         La loro agenzia sì. Quelle persone hanno <em>già</em> la fiducia che tu impiegheresti mesi
-        a costruire — e al terzo round del tavolo sono strutturalmente incentivate a dirti
+        a costruire, e al terzo giro del tavolo sono strutturalmente incentivate a dirti
         «guarda, ti presento una persona».</p>
     </details>
 
     <details>
-      <summary><span data-prezzo>199 €</span> più il sabato. Ne vale la pena?</summary>
-      <p>Fai il conto al contrario: quanto ti costa oggi un lead qualificato? E quanti ne generi
-        in una giornata di lavoro normale? Qui parliamo di 36 incontri selezionati algoritmicamente,
-        pranzo incluso, formazione inclusa, app inclusa. Se anche uno solo
-        di quei 36 ti apre una porta, il conto è chiuso.</p>
+      <summary><span data-prezzo>249 €</span> più il sabato. Ne vale la pena?</summary>
+      <p>Fai il conto al contrario: quanto ti costa oggi un lead qualificato? Qui parliamo di 18 incontri
+        con connettori selezionati, composti da un algoritmo, più pranzo, open bar e la premiazione
+        degli Awards. Se anche uno solo di quei 18 ti apre una porta, il conto è chiuso.
+        E se non hai i requisiti, il biglietto ti torna indietro per intero.</p>
     </details>
 
     <details>
       <summary>Dove si svolge esattamente e come arrivo?</summary>
-      <p>UNA Hotels Expo Fiera Milano, Via Giovanni Keplero 12, 20016 Pero (MI).
+      <p>UNA Hotels Expo Fiera Milano, Via Giovanni Keplero 12, 20016 Pero (MI)
+        <strong>(sede da confermare, saremo comunque sempre a Milano)</strong>.
         Vicinissimo alla fermata della metropolitana e all'uscita autostradale della Fiera,
         con parcheggio in loco.</p>
     </details>
@@ -1165,15 +1103,14 @@ footer a{color:#B9B3DA}
       <p>Sì, la vendita è riservata a titolari di partita IVA: il Forum è un evento business
         e i tavoli vengono composti su profili professionali.</p>
       <p><strong>Se sei un dipendente e non hai una partita IVA tua, puoi indicare quella
-        dell'azienda per cui lavori.</strong> Non è un ostacolo: serve solo a garantire che
-        in sala ci siano persone che possono davvero fare affari insieme.</p>
+        dell'azienda per cui lavori.</strong></p>
     </details>
 
     <details>
       <summary>Qual è il dress code dell'evento?</summary>
-      <p>È un evento business. Per gli uomini giacca e camicia, va bene anche il completo
-        spezzato casual; la cravatta non è necessaria. Per le donne meglio evitare abbigliamento
-        troppo colorato e sgargiante.</p>
+      <p>È un evento business, e quest'anno c'è anche una premiazione. Per gli uomini giacca e camicia,
+        va bene anche il completo spezzato; la cravatta non è necessaria. Per le donne meglio evitare
+        abbigliamento troppo colorato e sgargiante.</p>
       <p>In generale vale per tutti la stessa regola: <strong>non esiste una seconda occasione
         per fare una buona prima impressione.</strong></p>
     </details>
@@ -1183,21 +1120,16 @@ footer a{color:#B9B3DA}
       <p>A ogni tavolo hai <strong>tre giri da sessanta secondi</strong>, e ognuno ha una domanda
         sua. Non devi inventarti niente: sai già cosa dire e quando.</p>
       <ul class="bul">
-        <li><strong>Primo giro — chi sei.</strong> Il problema che risolvi, e perché lo risolvi
+        <li><strong>Primo giro: chi sei.</strong> Il problema che risolvi, e perché lo risolvi
           meglio di altri.</li>
-        <li><strong>Secondo giro — chi cerchi.</strong> Il tuo cliente ideale, descritto in modo
+        <li><strong>Secondo giro: chi cerchi.</strong> Il tuo cliente ideale, descritto in modo
           specifico e con un esempio concreto. «Le aziende» non è una risposta.</li>
-        <li><strong>Terzo giro — chi puoi aiutare.</strong> È il giro contro-intuitivo:
+        <li><strong>Terzo giro: chi puoi aiutare.</strong> È il giro contro-intuitivo:
           <strong>di te non parli più</strong>. Hai ascoltato gli altri e preso appunti, e adesso
           provi ad aprire una porta a qualcuno del tavolo con la tua rete. Senza fare nomi:
-          «Giulio, ho capito cosa cerchi e credo di avere la persona giusta — questo è il mio
+          «Giulio, ho capito cosa cerchi e credo di avere la persona giusta: questo è il mio
           numero, sentiamoci.» È il giro in cui, per riflesso, qualcun altro apre una porta a te.</li>
       </ul>
-      <p>Il terzo giro è la ragione per cui questo non è il solito networking: ti obbliga a
-        ragionare da connettore invece che da venditore, ed è lì che nascono le presentazioni
-        che contano.</p>
-      <p>Abbiamo preparato anche un documento sintetico che ti guida a prepararti al meglio per la
-        giornata: come presentarti, cosa chiedere e come sfruttare i tre giri.</p>
       <p><a href="https://docs.google.com/document/d/1erdnRT8OzoSCti2uJyqt2vQOttWA45EYfUW_04bJle0/edit"
         target="_blank" rel="noopener" style="color:var(--gold-dk);font-weight:700">
         Scarica la guida alla preparazione →</a></p>
@@ -1205,7 +1137,8 @@ footer a{color:#B9B3DA}
 
     <details>
       <summary>I biglietti sono rimborsabili?</summary>
-      <p>Sì, se non puoi più venire: vale la scala di cancellazione qui sotto. Il rimborso si
+      <p><strong>Se non hai i requisiti, il rimborso è sempre del 100%.</strong> Se invece li hai
+        ma non puoi più venire, vale la scala di cancellazione qui sotto. Il rimborso si
         richiede dal link che ricevi nella mail subito dopo l'acquisto.</p>
       <ul>
         <li><strong>Entro 7 giorni dall'acquisto:</strong> rimborso del 100% tranne se sotto data come qui di seguito esplicato.</li>
@@ -1220,24 +1153,23 @@ footer a{color:#B9B3DA}
 <!-- ══════════ CHIUSURA ══════════ -->
 <section class="sec-dark">
   <div class="wrap narrow" style="text-align:center">
-    <h2>Sabato 17 ottobre<br>ti siedi comunque da qualche parte.</h2>
-    <p class="lead">La domanda è solo una: <strong>quel tavolo l'ha scelto il caso o l'ha calcolato un algoritmo
-      su 4 milioni di parametri?</strong></p>
-    <p>Perché fra sei mesi ti ricorderai di due cose: le persone che hai conosciuto
-      e quelle che avresti potuto conoscere se solo ti fossi seduto tre metri più in là.</p>
+    <h2>Il 23 ottobre a Milano<br>ci saranno 200 persone.</h2>
+    <p class="lead">La domanda è solo una: <strong>vuoi essere una di loro, o vuoi sentirtelo raccontare
+      da chi c'era?</strong></p>
+    <p>Fra sei mesi ti ricorderai di due cose: le persone che hai conosciuto
+      e quelle che avresti potuto conoscere se solo fossi stato in quella sala.</p>
 
     <div class="cta-block">
-      <a href="https://auto.migamatch.com/shop?sku=MM_FORUM_MI_20261017" class="btn big" data-cta="checkout">
-        PRENDI IL TUO POSTO A <span data-prezzo>199 €</span> →
+      <a href="https://auto.migamatch.com/shop?sku=MM_FORUM_MI_20271023&amp;add=1" class="btn big" data-cta="checkout">
+        PRENDI IL TUO POSTO A <span data-prezzo>249 €</span> →
       </a>
-      <p class="btn-sub" style="color:#A9A3CE">250 posti · pranzo incluso<br><span style="font-size:.78rem">Vendita riservata a titolari di partita IVA. Se sei dipendente puoi indicare la partita IVA dell'azienda per cui lavori.</span></p>
+      <p class="btn-sub" style="color:#A9A3CE">200 posti · accesso su requisiti · rimborso del 100% se non li hai<br><span style="font-size:.78rem">Vendita riservata a titolari di partita IVA. Se sei dipendente puoi indicare la partita IVA dell'azienda per cui lavori.</span></p>
     </div>
 
     <div class="quote" style="text-align:left;max-width:640px;margin:40px auto 0">
       <strong>P.S.</strong> Se sei arrivato fin quaggiù e stai ancora pensando
-      «sì però io non conosco nessuno»: torna su, apri il <a href="#tool" style="color:var(--gold)">tool</a>
-      e seleziona il settore dei tuoi clienti. Guarda quante persone, in quella rete,
-      ci parlano tutti i giorni. Poi decidi.
+      «sì però io non so se ho i requisiti»: torna su, rileggi i <a href="#requisiti" style="color:var(--gold)">quattro requisiti</a>.
+      Ne basta uno. E se poi non rientri, il biglietto ti torna indietro per intero.
     </div>
   </div>
 </section>
@@ -1250,23 +1182,17 @@ footer a{color:#B9B3DA}
       <span class="mark"><span class="w">FORUM</span> <span class="y">CONNECTIONS</span></span>
     </div>
     <p>Forum Connections è l'evento dal vivo ideato da <strong style="color:#CFCAE8">Segnalazione Vincente</strong>
-      e <strong style="color:#CFCAE8">Rete Segnalatori</strong>, gestito dall'applicazione MigaMATCH
+      e <a href="https://www.reteconnettori.com" target="_blank" rel="noopener"><strong style="color:#CFCAE8">Rete Connettori</strong></a>, gestito dall'applicazione MigaMATCH
       con algoritmo AIRA©.</p>
-    <p>Milano, sabato 17 ottobre 2026 — UNA Hotels Expo Fiera Milano,
-      Via Giovanni Keplero 12, 20016 Pero (MI).</p>
+    <p>Milano, sabato 23 ottobre 2027, UNA Hotels Expo Fiera Milano,
+      Via Giovanni Keplero 12, 20016 Pero (MI) (sede da confermare, saremo comunque sempre a Milano).</p>
     <p style="margin-top:22px">Media partner: <strong style="color:#CFCAE8">Economy</strong> ·
-      Patrocinato dall'Albo dei Segnalatori di Opportunità ·
       <a href="https://www.ingegneriadellerelazioni.com">ingegneriadellerelazioni.com</a></p>
     <!-- Il consenso dev'essere revocabile con la stessa facilita' con cui e'
          stato dato: da qui si riapre il pannello. -->
     <p style="margin-top:20px">
       <a href="https://www.migastone.com/privacy" target="_blank" rel="noopener">Privacy Policy</a> ·
       <button type="button" class="fc-cs-link" data-consenso-preferenze>Preferenze cookie</button></p>
-    <p style="font-size:.78rem;opacity:.7;margin-top:20px">
-      I dati del tool «Chi può aprirti le porte» provengono da un'estrazione aggregata e anonima
-      della rete MigaMATCH del 17 agosto 2026 (2.142 profili qualificati). Nessun dato personale
-      è esposto in questa pagina. I numeri della rete non coincidono con i 250 partecipanti dell'evento:
-      indicano il bacino da cui i partecipanti provengono.</p>
   </div>
 </footer>
 
@@ -1284,25 +1210,23 @@ footer a{color:#B9B3DA}
 <!-- ══════════ STICKY ══════════ -->
 <div class="sticky" id="sticky">
   <div class="wrap">
-    <div class="txt">17 ottobre · Milano — <b id="sticky-cd">—</b> al Forum</div>
-    <a href="https://auto.migamatch.com/shop?sku=MM_FORUM_MI_20261017" class="btn sm" data-cta="checkout">Prendi il posto: <span data-prezzo>199 €</span></a>
+    <div class="txt">23 ottobre · Milano · 200 posti · <b id="sticky-cd">…</b> al Forum</div>
+    <a href="https://auto.migamatch.com/shop?sku=MM_FORUM_MI_20271023&amp;add=1" class="btn sm" data-cta="checkout">Prendi il posto: <span data-prezzo>249 €</span></a>
   </div>
 </div>
 
-<script src="assets/dati-rete.js"></script>
 <script>
 /* ---------- LISTINO ----------
    Il prezzo compariva scritto a mano in cinque punti: pulsanti, barra in
    basso, FAQ e la scheda «attivo ora». Ogni scaglione voleva qualcuno che si
    ricordasse di cambiarli tutti nella stessa notte, e bastava dimenticarne
    uno per mostrare una cifra e incassarne un'altra. Adesso lo decide la data.
-   Nel codice resta scritto l'ultimo scaglione, 199 €, che vale fino
-   all'evento: se il JavaScript non gira, la cifra in pagina e' comunque giusta.
-   Gli scaglioni passati restano qui come storia, non compaiono piu'. */
+   Per il 23 ottobre 2027 lo scaglione e' uno solo, 249 €, ed e' anche la
+   cifra scritta nell'HTML: se il JavaScript non gira, in pagina e' giusta.
+   Storia: per Milano 2026 erano 159 € fino al 31/8, 179 € fino al 30/9 e
+   199 € fino al 17/10. */
 const LISTINO = [
-  { fino: '2026-08-31', prezzo: '159 €' },
-  { fino: '2026-09-30', prezzo: '179 €' },
-  { fino: '2026-10-17', prezzo: '199 €' }
+  { fino: '2027-10-23', prezzo: '249 €' }
 ];
 
 function scaglioneDiOggi(){
@@ -1320,7 +1244,7 @@ function scaglioneDiOggi(){
 })();
 
 /* ---------- COUNTDOWN ---------- */
-const TARGET = new Date('2026-10-17T09:00:00+02:00').getTime();
+const TARGET = new Date('2027-10-23T11:00:00+02:00').getTime();
 function tick(){
   const d = TARGET - Date.now();
   const el = id => document.getElementById(id);
@@ -1353,17 +1277,17 @@ const TESTIMONIANZE = {
   ],
   'tg-giornata': [
     {t:'yt', id:'38QwKzKUwmI', who:'Flavia Fiori'},
-    {t:'vm', id:'929142492',   who:'Emanuele Properzi — Bookness'},
+    {t:'vm', id:'929142492',   who:'Emanuele Properzi, Bookness'},
     {t:'vm', id:'989952292',   who:'Giacomo Bruno'},
-    {t:'vm', id:'929030558',   who:'La vision — Torino 2024'}
+    {t:'vm', id:'929030558',   who:'La vision, Torino 2024'}
   ],
   'tg-formatori': [
-    {t:'yt', id:'_NtUNdpTcvk', who:'Oscar Dalvit — Ingegneria Relazionale'},
-    {t:'yt', id:'u9D3TD6oc3k', who:'Giuseppe Tringali — Hai solo 60 secondi'},
-    {t:'yt', id:'MrVyDNGmv2U', who:'Walter Klinkon — Le relazioni sono un’arte'},
-    {t:'yt', id:'RCeoGP1NfS4', who:'Giuseppe Palma — Dall’Italia all’Europa'},
-    {t:'yt', id:'63ddvqRf540', who:'Lisa Marie Gelhaus — Il gancio'},
-    {t:'vm', id:'1124648070',  who:'Andrea Pietrini — YOURgroup'},
+    {t:'yt', id:'_NtUNdpTcvk', who:'Oscar Dalvit, Ingegneria Relazionale'},
+    {t:'yt', id:'u9D3TD6oc3k', who:'Giuseppe Tringali, Hai solo 60 secondi'},
+    {t:'yt', id:'MrVyDNGmv2U', who:'Walter Klinkon, Le relazioni sono un’arte'},
+    {t:'yt', id:'RCeoGP1NfS4', who:'Giuseppe Palma, Dall’Italia all’Europa'},
+    {t:'yt', id:'63ddvqRf540', who:'Lisa Marie Gelhaus, Il gancio'},
+    {t:'vm', id:'1124648070',  who:'Andrea Pietrini, YOURgroup'},
     {t:'vm', id:'1132170294',  who:'Katia Burdet e Giuseppe Tringali'}
   ]
 };
@@ -1398,134 +1322,6 @@ Object.entries(TESTIMONIANZE).forEach(([box, lista]) => {
     host.appendChild(card);
   });
 });
-
-/* ---------- TOOL ---------- */
-const sel    = new Set();   // aree di influenza scelte
-const selDim = new Set();   // dimensioni aziendali scelte
-const chips    = document.getElementById('chips');
-const chipsDim = document.getElementById('chips-dim');
-const out      = document.getElementById('out');
-const fmt      = n => n.toLocaleString('it-IT');
-/* Quota sul bacino di riferimento. Le aree si leggono su tutta la rete,
-   le dimensioni aziendali solo su chi ha compilato quel campo: usare
-   RETE_TOT anche li' farebbe sembrare la copertura meta' di quella vera. */
-const pct      = (n, base) => Math.round(n / base * 100) + '%';
-
-AREE.forEach(a => {
-  const b = document.createElement('button');
-  b.className = 'chip'; b.type = 'button';
-  b.setAttribute('aria-pressed','false'); b.dataset.id = a.id;
-  b.innerHTML = `<span>${a.ico}</span> ${a.nome} <span class="cnt">${pct(a.tot, RETE_TOT)}</span>`;
-  b.addEventListener('click', () => {
-    if (sel.has(a.id)) { sel.delete(a.id); b.setAttribute('aria-pressed','false'); }
-    else               { sel.add(a.id);    b.setAttribute('aria-pressed','true');  }
-    render();
-  });
-  chips.appendChild(b);
-});
-
-DIMENSIONI.forEach(d => {
-  const b = document.createElement('button');
-  b.className = 'chip'; b.type = 'button';
-  b.setAttribute('aria-pressed','false'); b.dataset.id = d.id;
-  b.innerHTML = `${d.nome} <span style="color:#8B87A6;font-weight:500">${d.det}</span>
-                 <span class="cnt">${pct(d.tot, DIM_COMPILATO)}</span>`;
-  b.addEventListener('click', () => {
-    if (selDim.has(d.id)) { selDim.delete(d.id); b.setAttribute('aria-pressed','false'); }
-    else                  { selDim.add(d.id);    b.setAttribute('aria-pressed','true');  }
-    render();
-  });
-  chipsDim.appendChild(b);
-});
-
-document.getElementById('reset').addEventListener('click', () => {
-  sel.clear(); selDim.clear();
-  document.querySelectorAll('#chips .chip, #chips-dim .chip')
-    .forEach(c => c.setAttribute('aria-pressed','false'));
-  render();
-});
-
-function render(){
-  if (!sel.size){
-    out.innerHTML = '<p class="tool-empty">Seleziona almeno un settore qui sopra per vedere chi, in sala, ci può entrare per te.</p>';
-    return;
-  }
-  const aree = AREE.filter(a => sel.has(a.id));
-  const dims = DIMENSIONI.filter(d => selDim.has(d.id));
-
-  /* copertura: il massimo tra le combinazioni scelte è la stima prudente
-     (le persone si sovrappongono, quindi NON sommiamo).
-     Con il filtro dimensione attivo si legge l'incrocio area × dimensione. */
-  const picco = dims.length
-    ? Math.max(...aree.flatMap(a => dims.map(d => (AREA_X_DIM[a.id] || {})[d.id] || 0)))
-    : Math.max(...aree.map(a => a.tot));
-
-  /* Il denominatore segue il filtro: senza dimensione e' tutta la rete, con la
-     dimensione e' il sottoinsieme che ha compilato quel campo. */
-  const base = dims.length ? DIM_COMPILATO : RETE_TOT;
-
-  /* sottosettori uniti */
-  const subs = [];
-  aree.forEach(a => (SOTTOSETTORI[a.id]||[]).forEach(x => subs.push(x)));
-  subs.sort((x,y) => y.n - x.n);
-
-  /* presentatori: sommiamo per ruolo+settore, poi prendiamo i primi */
-  const map = new Map();
-  aree.forEach(a => (PRESENTATORI[a.id]||[]).forEach(p => {
-    const k = p.r + '||' + p.s;
-    map.set(k, (map.get(k)||0) + p.n);
-  }));
-  const pres = [...map.entries()]
-    .map(([k,n]) => { const [r,s] = k.split('||'); return {r,s,n}; })
-    .sort((x,y) => y.n - x.n).slice(0,8);
-
-  const nomi = aree.map(a => a.nome).join(' · ');
-  const nomiDim = dims.map(d => `${d.nome} (${d.det})`).join(' · ');
-
-  out.innerHTML = `
-    <div class="res-head">
-      <span class="big">${pct(picco, base)}</span>
-      <p>${dims.length ? 'di chi ha dichiarato la taglia delle aziende' : 'della rete MigaMATCH'}
-      ha influenza diretta in:<br><strong style="color:#fff">${nomi}</strong>
-      <br><span style="display:inline-block;margin-top:6px;font-size:.85rem;color:#8B87A6">
-        ${fmt(picco)}+ persone su ${fmt(base)}</span>
-      ${dims.length ? `<br><span style="display:inline-block;margin-top:10px;padding:5px 14px;
-          border:1px solid rgba(239,199,94,.5);border-radius:99px;font-size:.85rem">
-          e ci arrivano in aziende di taglia: <strong style="color:var(--gold)">${nomiDim}</strong></span>` : ''}</p>
-    </div>
-    <div class="res-grid">
-      <div class="res-col">
-        <h4>Chi può presentarti — professione e settore</h4>
-        <ul class="res-list">
-          ${pres.map(p => `<li>
-              <span><span class="role">${p.r}</span><br><span class="sect">${p.s}</span></span>
-              <span class="n">${fmt(p.n)}</span>
-            </li>`).join('')}
-        </ul>
-      </div>
-      <div class="res-col">
-        <h4>Le porte che possono aprirti</h4>
-        <ul class="res-list">
-          ${subs.slice(0,10).map(x => `<li>
-              <span>${x.s}</span><span class="n">${fmt(x.n)}</span>
-            </li>`).join('')}
-        </ul>
-      </div>
-    </div>
-    <p class="tool-note">
-      <strong>Come leggerlo.</strong> La colonna di sinistra dice <em>chi sono</em> le persone che hanno
-      contatti nei settori che hai scelto: è il loro mestiere, ed è il motivo per cui possono presentarti.
-      La colonna di destra dice <em>dove</em> arrivano esattamente i loro contatti.
-      La percentuale grande è una stima prudente: prendiamo la combinazione più popolata invece
-      di sommare, perché la stessa persona ha spesso influenza in più settori e sommare gonfierebbe il dato.
-      ${dims.length ? `<br><strong>Sul filtro dimensione.</strong> La taglia delle aziende è un campo
-      facoltativo della profilazione: l'ha compilato ${fmt(DIM_COMPILATO)} connettori su ${fmt(RETE_TOT)}.
-      Filtrando per dimensione stai quindi cercando dentro quei ${fmt(DIM_COMPILATO)}, non dentro tutta
-      la rete: i numeri che vedi sono per forza più bassi, ma sono quelli certi.` : ''}
-      Estrazione aggregata e anonima della rete MigaMATCH al 17 agosto 2026 (${fmt(RETE_TOT)} profili qualificati):
-      è il bacino da cui vengono selezionati i 250 partecipanti dell'evento.
-    </p>`;
-}
 </script>
 
 </body>
