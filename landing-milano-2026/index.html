@@ -1290,7 +1290,7 @@ addEventListener('scroll', () => {
    programma della giornata. Le date dei video vecchi sono quelle di pubblicazione su
    YouTube e Vimeo, lette il 20 dicembre 2026.
    Milano 2026 ha copertine proprie (frase dal video + nome) in assets/img/video/milano-2026/;
-   un video senza id di Vimeo (Di Pisa: il file del service era rotto) resta in lista ma
+   un video senza id di Vimeo (id:null, file non ancora pronto) resta in lista ma
    non viene mostrato, cosi' basta scrivere l'id per farlo comparire.
    Caricamento on-click: senza facciata sarebbero decine di iframe aperti tutti insieme. */
 const MI26 = 'assets/img/video/milano-2026/';
@@ -1321,7 +1321,7 @@ const TESTIMONIANZE = [
   {t:'vm', id:'1256905949', cop:'intervista-05-mauro-cristiano', who:'Mauro Cristiano, Innovative Food Science', cosa:'«Abbiamo ottenuto il 90% di successo negli incontri»', quando:'Milano, 17 ottobre 2026'},
   {t:'vm', id:'1256905952', cop:'intervista-06-paolo-michielin', who:'Paolo Michielin, Earthcare Group', cosa:'«Partire dalla digitalizzazione invece che dal caso ti fa partire da un livello top»', quando:'Milano, 17 ottobre 2026'},
   {t:'vm', id:'1256906129', cop:'intervista-07-paolo-chessa', who:'Paolo Chessa, consulente aziendale', cosa:'«Le relazioni moltiplicano le opportunità»', quando:'Milano, 17 ottobre 2026'},
-  {t:'vm', id:null, cop:'intervista-08-angela-di-pisa', who:'Angela Di Pisa, avvocato', cosa:'«L\u2019AI ha creato connessioni non casuali»', quando:'Milano, 17 ottobre 2026'},
+  {t:'vm', id:'1257607193', cop:'intervista-08-angela-di-pisa', who:'Angela Di Pisa, avvocato', cosa:'«L\u2019AI ha creato connessioni non casuali»', quando:'Milano, 17 ottobre 2026'},
   {t:'vm', id:'1256906132', cop:'intervista-09-katia-burdet', who:'Katia Burdet, Key To Be', cosa:'«Connessioni così forti che abbiamo aperto un gruppo WhatsApp»', quando:'Milano, 17 ottobre 2026'},
   {t:'vm', id:'1256906134', cop:'intervista-10-loana-ciavatta', who:'Loana Ciavatta, Invictus Aziende', cosa:'«Ho trovato connessioni per me e per i miei clienti»', quando:'Milano, 17 ottobre 2026'},
   {t:'vm', id:'1256905781', cop:'intervista-11-gianluigi-nasto', who:'Gianluigi Nasto, consulenza direzionale', cosa:'«Tre tavoli su tre, tutti molto interessanti»', quando:'Milano, 17 ottobre 2026'},
