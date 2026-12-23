@@ -98,10 +98,9 @@ libro ha l'accesso garantito al Forum.
 - **Chi non ha i requisiti**: rimborso del 100%, sempre.
 - **Chi li ha ma non può più venire** segue la scala di cancellazione, richiedibile
   dal link ricevuto per email dopo l'acquisto:
-  - entro 7 giorni dall'acquisto: rimborso 100%, tranne se sotto data come ai
-    due punti seguenti
-  - se mancano meno di 30 giorni all'evento: rimborso 50%
-  - se mancano meno di 15 giorni: non rimborsabile
+  - più di 30 giorni prima dell'evento: rimborso 100%
+  - da 30 a 15 giorni prima: rimborso 50%
+  - meno di 15 giorni prima: non rimborsabile
 
 ## Chi partecipa
 
